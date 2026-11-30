@@ -4,25 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#500000">
+<meta name="description" content="Park 100 is a student innovation prototype exploring parking availability information for Texas A&M Lot 100.">
 <title>Park 100 | Lot 100 Parking Intelligence</title>
 <style>
 :root{--maroon:#500000;--maroon2:#6b1118;--gold:#c9a227;--ink:#171717;--muted:#6b7280;--line:#e7e3df;--bg:#f5f4f2;--white:#fff;--green:#168653;--amber:#b7791f;--red:#b33b3b;--shadow:0 12px 34px rgba(32,20,20,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button{font:inherit;cursor:pointer}.shell{min-height:100vh}.topbar{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,56px);position:sticky;top:0;z-index:20}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.06em;color:var(--maroon)}.brand-mark{width:38px;height:38px;border-radius:11px;background:var(--maroon);display:grid;place-items:center;color:white;font-size:21px}.brand small{display:block;font-size:9px;letter-spacing:.18em;color:#777;margin-top:2px}.nav{display:flex;gap:5px}.nav button{border:0;background:transparent;color:#5d5d5d;padding:10px 13px;border-radius:9px;font-weight:700;font-size:13px}.nav button.active,.nav button:hover{background:#f4ebeb;color:var(--maroon)}.top-right{display:flex;align-items:center;gap:12px}.demo-pill{font-size:11px;font-weight:800;letter-spacing:.08em;color:#8b5e13;background:#fff5d9;border:1px solid #f0dfaa;padding:7px 10px;border-radius:30px}.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 11px}.page{display:none;max-width:1240px;margin:auto;padding:34px clamp(18px,4vw,42px) 70px}.page.active{display:block}.eyebrow{font-size:11px;font-weight:900;letter-spacing:.16em;color:var(--maroon);text-transform:uppercase}.hero{background:linear-gradient(120deg,#430006,#6b1118 65%,#321014);border-radius:22px;padding:clamp(25px,5vw,48px);color:white;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"P100";position:absolute;right:-8px;bottom:-62px;font-size:clamp(130px,24vw,280px);font-weight:1000;letter-spacing:-.1em;color:rgba(255,255,255,.045);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:720px}.hero .eyebrow{color:#e5c66c}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.045em;margin:14px 0}.hero p{font-size:16px;line-height:1.65;color:#f0e6e6;max-width:650px;margin:0}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:10px;padding:12px 17px;font-weight:800;font-size:13px;transition:.18s}.btn-primary{background:var(--gold);color:#261c00}.btn-primary:hover{background:#e1bd4f;transform:translateY(-1px)}.btn-light{background:white;color:var(--maroon)}.btn-outline{background:white;border:1px solid var(--line);color:var(--ink)}.btn-dark{background:var(--maroon);color:white}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:32px 0 15px}.section-head h2{font-size:21px;margin:5px 0 0;letter-spacing:-.03em}.section-head p{margin:0;color:var(--muted);font-size:13px}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(4,1fr);margin-top:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 3px 12px rgba(0,0,0,.025)}.stat-label{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.08em;text-transform:uppercase}.stat-value{font-size:34px;font-weight:900;letter-spacing:-.05em;margin:8px 0 3px}.stat-note{font-size:11px;color:var(--muted)}.green{color:var(--green)}.gold{color:var(--gold)}.dashboard-grid{grid-template-columns:1.35fr .85fr;margin-top:15px}.map-card{padding:20px}.map-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.map-head h3,.card h3{font-size:16px;margin:0}.map-head p,.card-sub{font-size:12px;color:var(--muted);margin:5px 0 0}.map{margin-top:17px;background:#eef1eb;border-radius:13px;min-height:300px;position:relative;overflow:hidden;padding:18px;border:1px solid #e1e6dc}.map:before,.map:after{content:"";position:absolute;background:#dce4d7;border-radius:40px;transform:rotate(-19deg)}.map:before{width:120%;height:34px;top:48%;left:-8%}.map:after{width:34px;height:140%;top:-20%;left:53%;transform:rotate(17deg)}.map-label{position:absolute;z-index:2;font-size:10px;color:#637060;font-weight:800;letter-spacing:.1em}.lot{position:absolute;z-index:3;inset:14% 15%;border:2px dashed #a5b4a0;border-radius:12px;background:rgba(255,255,255,.45);display:grid;grid-template-columns:repeat(10,1fr);grid-template-rows:repeat(6,1fr);gap:5px;padding:13px}.space{border-radius:4px;background:#a9b5a4;min-height:12px;opacity:.9}.space.open{background:#2a9d68}.space.held{background:#d5a33c}.map-legend{display:flex;gap:15px;flex-wrap:wrap;margin-top:12px}.legend{display:flex;align-items:center;gap:6px;font-size:11px;color:#626b60}.dot{width:9px;height:9px;border-radius:3px}.map-callout{position:absolute;z-index:5;right:20px;top:18px;background:#fff;border:1px solid var(--line);padding:10px 12px;border-radius:10px;box-shadow:var(--shadow);font-size:11px}.map-callout strong{display:block;font-size:17px;color:var(--green)}.side-stack{display:grid;gap:15px}.availability-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.availability-number{font-size:53px;font-weight:950;letter-spacing:-.06em;color:var(--green);line-height:1;margin:13px 0 6px}.progress{height:9px;background:#eee;border-radius:20px;overflow:hidden;margin:13px 0 7px}.progress span{display:block;height:100%;background:var(--green);border-radius:20px;transition:width .35s}.row-between{display:flex;align-items:center;justify-content:space-between;gap:10px}.tiny{font-size:11px;color:var(--muted)}.status{display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:900;color:var(--green);letter-spacing:.06em;text-transform:uppercase}.status:before{content:"";width:7px;height:7px;background:currentColor;border-radius:50%}.camera-list{display:grid;gap:10px;margin-top:15px}.camera-row{display:flex;align-items:center;justify-content:space-between;font-size:12px}.camera-row span:last-child{font-weight:800;color:var(--green)}.notice{background:#fff9e9;border:1px solid #f0dfaa;color:#73540c;padding:13px 15px;border-radius:12px;font-size:12px;line-height:1.5;margin-top:15px}.feature-grid{grid-template-columns:repeat(3,1fr)}.feature-icon{width:38px;height:38px;border-radius:11px;background:#f5ebeb;color:var(--maroon);display:grid;place-items:center;font-size:18px;margin-bottom:13px}.feature h3{margin:0 0 7px}.feature p{font-size:12px;color:var(--muted);line-height:1.6;margin:0}.toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.select{border:1px solid var(--line);background:white;border-radius:9px;padding:10px 12px;color:#444;font-size:12px}.lot-table{width:100%;border-collapse:collapse;margin-top:15px}.lot-table th{text-align:left;font-size:10px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;padding:11px;border-bottom:1px solid var(--line)}.lot-table td{padding:13px 11px;border-bottom:1px solid #f0eeeb;font-size:12px}.lot-table tr:last-child td{border:0}.availability-tag{font-weight:800;color:var(--green)}.tag-muted{color:var(--muted)}.pitch-hero{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.pitch-hero h1{font-size:clamp(27px,4vw,42px);letter-spacing:-.05em;margin:8px 0}.price{font-size:42px;font-weight:950;color:var(--maroon);letter-spacing:-.06em}.price-label{font-size:11px;color:var(--muted)}.pitch-grid{grid-template-columns:repeat(3,1fr);margin-top:15px}.pitch-card p{font-size:12px;line-height:1.6;color:var(--muted)}.budget-row{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:center;margin:14px 0;font-size:12px}.budget-bar{height:8px;background:#eee;border-radius:10px;overflow:hidden}.budget-bar span{height:100%;display:block;background:var(--maroon)}.qa{border:1px solid var(--line);border-radius:12px;margin-top:9px;background:#fff;overflow:hidden}.qa summary{cursor:pointer;padding:15px 17px;font-weight:800;font-size:13px;list-style:none;display:flex;justify-content:space-between;gap:12px}.qa summary:after{content:"+";color:var(--maroon);font-size:18px}.qa[open] summary:after{content:"−"}.qa .answer{padding:0 17px 16px;font-size:12px;color:#59616b;line-height:1.7}.qa .answer strong{color:var(--ink)}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:15px}.step{border-top:3px solid var(--gold);background:white;border-radius:0 0 12px 12px;padding:15px}.step b{font-size:12px}.step p{font-size:11px;color:var(--muted);line-height:1.5}.footer{max-width:1240px;margin:0 auto;padding:0 30px 35px;color:#888;font-size:10px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.toast{position:fixed;bottom:20px;right:20px;background:#211719;color:white;padding:13px 17px;border-radius:10px;box-shadow:var(--shadow);font-size:12px;z-index:50;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.modal-backdrop{display:none;position:fixed;inset:0;background:rgba(15,10,10,.55);z-index:40;place-items:center;padding:20px}.modal-backdrop.show{display:grid}.modal{background:white;border-radius:18px;padding:25px;max-width:430px;width:100%;box-shadow:var(--shadow)}.modal h2{margin:0 0 7px;font-size:22px}.modal p{font-size:12px;line-height:1.6;color:var(--muted)}.modal input{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;margin:8px 0 14px}.mobile-nav{display:none}
-@media(max-width:850px){.nav{display:none;position:absolute;top:69px;left:0;right:0;background:#fff;padding:10px 18px 16px;border-bottom:1px solid var(--line);flex-direction:column}.nav.open{display:flex}.nav button{text-align:left}.menu-btn{display:block}.stats{grid-template-columns:repeat(2,1fr)}.dashboard-grid{grid-template-columns:1fr}.feature-grid,.pitch-grid{grid-template-columns:1fr 1fr}.pitch-hero{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.page{padding-top:20px}.topbar{padding:0 15px}.demo-pill{display:none}.stats{gap:9px}.card{padding:15px}.stat-value{font-size:29px}.feature-grid,.pitch-grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.map{min-height:250px}.lot{inset:20% 8%;gap:3px;padding:8px}.budget-row{grid-template-columns:1fr auto}.budget-row .budget-bar{grid-column:1/-1;grid-row:2}.section-head{align-items:start;flex-direction:column}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button{font:inherit;cursor:pointer}a{color:var(--maroon)}.shell{min-height:100vh}.topbar{min-height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,56px);position:sticky;top:0;z-index:20}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.06em;color:var(--maroon);white-space:nowrap}.brand-mark{width:38px;height:38px;border-radius:11px;background:var(--maroon);display:grid;place-items:center;color:white;font-size:21px}.brand small{display:block;font-size:9px;letter-spacing:.18em;color:#777;margin-top:2px}.nav{display:flex;gap:4px;flex-wrap:wrap}.nav button{border:0;background:transparent;color:#5d5d5d;padding:10px 12px;border-radius:9px;font-weight:700;font-size:12px}.nav button.active,.nav button:hover{background:#f4ebeb;color:var(--maroon)}.top-right{display:flex;align-items:center;gap:12px}.demo-pill{font-size:10px;font-weight:800;letter-spacing:.08em;color:#8b5e13;background:#fff5d9;border:1px solid #f0dfaa;padding:7px 10px;border-radius:30px;white-space:nowrap}.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 11px}.page{display:none;max-width:1240px;margin:auto;padding:34px clamp(18px,4vw,42px) 70px}.page.active{display:block}.eyebrow{font-size:11px;font-weight:900;letter-spacing:.16em;color:var(--maroon);text-transform:uppercase}.hero{background:linear-gradient(120deg,#430006,#6b1118 65%,#321014);border-radius:22px;padding:clamp(25px,5vw,48px);color:white;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"P100";position:absolute;right:-8px;bottom:-62px;font-size:clamp(130px,24vw,280px);font-weight:1000;letter-spacing:-.1em;color:rgba(255,255,255,.045);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:760px}.hero .eyebrow{color:#e5c66c}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.045em;margin:14px 0}.hero p{font-size:16px;line-height:1.65;color:#f0e6e6;max-width:680px;margin:0}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:10px;padding:12px 17px;font-weight:800;font-size:13px;transition:.18s}.btn-primary{background:var(--gold);color:#261c00}.btn-primary:hover{background:#e1bd4f;transform:translateY(-1px)}.btn-light{background:white;color:var(--maroon)}.btn-outline{background:white;border:1px solid var(--line);color:var(--ink)}.btn-dark{background:var(--maroon);color:white}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:32px 0 15px}.section-head h2{font-size:21px;margin:5px 0 0;letter-spacing:-.03em}.section-head p{margin:0;color:var(--muted);font-size:13px}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(3,1fr);margin-top:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 3px 12px rgba(0,0,0,.025)}.stat-label{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.08em;text-transform:uppercase}.stat-value{font-size:34px;font-weight:900;letter-spacing:-.05em;margin:8px 0 3px}.stat-note{font-size:11px;color:var(--muted);line-height:1.5}.green{color:var(--green)}.gold{color:var(--gold)}.dashboard-grid{grid-template-columns:1.25fr .9fr;margin-top:15px}.map-card{padding:20px}.map-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.map-head h3,.card h3{font-size:16px;margin:0}.map-head p,.card-sub{font-size:12px;color:var(--muted);margin:5px 0 0}.availability-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.availability-number{font-size:53px;font-weight:950;letter-spacing:-.06em;color:var(--green);line-height:1;margin:13px 0 6px}.progress{height:9px;background:#eee;border-radius:20px;overflow:hidden;margin:13px 0 7px}.progress span{display:block;height:100%;background:var(--green);border-radius:20px;transition:width .35s}.row-between{display:flex;align-items:center;justify-content:space-between;gap:10px}.tiny{font-size:11px;color:var(--muted);line-height:1.5}.status{display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:900;color:var(--green);letter-spacing:.06em;text-transform:uppercase}.status:before{content:"";width:7px;height:7px;background:currentColor;border-radius:50%}.status.amber{color:var(--amber)}.status.red{color:var(--red)}.scenario-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:15px}.scenario-btn{background:white;border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:left;color:var(--ink);transition:.18s}.scenario-btn strong{display:block;font-size:13px}.scenario-btn span{display:block;font-size:10px;color:var(--muted);margin-top:4px}.scenario-btn.active{border:2px solid var(--maroon);background:#fbf5f5;box-shadow:0 4px 14px rgba(80,0,0,.08)}.scenario-btn:focus-visible,.btn:focus-visible,.nav button:focus-visible{outline:3px solid #e0bd55;outline-offset:2px}.demo-explanation{border-left:4px solid var(--gold);background:#fffaf0;border-radius:0 10px 10px 0;padding:12px 14px;margin-top:13px;font-size:12px;line-height:1.6;color:#5c4a20}.visual-map{margin-top:17px;background:#eef1eb;border-radius:13px;min-height:330px;position:relative;overflow:hidden;padding:16px;border:1px solid #e1e6dc}.visual-map:before,.visual-map:after{content:"";position:absolute;background:#dce4d7;border-radius:40px;transform:rotate(-19deg)}.visual-map:before{width:120%;height:28px;top:48%;left:-8%}.visual-map:after{width:28px;height:140%;top:-20%;left:53%;transform:rotate(17deg)}.map-label{position:absolute;z-index:2;font-size:9px;color:#637060;font-weight:900;letter-spacing:.08em}.zone-grid{position:absolute;z-index:3;inset:16% 11% 15%;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:7px}.zone{border:1px solid #aab8a4;border-radius:9px;background:rgba(255,255,255,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;position:relative;min-width:0;text-align:center;transition:.25s}.zone b{font-size:13px;color:#354536}.zone small{font-size:8px;color:#667363}.zone .cam{font-size:12px;color:var(--maroon);font-weight:900}.zone.open{background:#d8f0e2;border-color:#4b9b70}.zone.busy{background:#f8e6c2;border-color:#c18b36}.zone.full{background:#f1d6d6;border-color:#b66a6a}.zone.reduced{opacity:.7}.zone.a{grid-column:2;grid-row:1}.zone.b{grid-column:1;grid-row:2}.zone.c{grid-column:2;grid-row:2}.zone.d{grid-column:1;grid-row:3}.zone.e{grid-column:2;grid-row:3}.zone.f{grid-column:3;grid-row:3}.zone.g{grid-column:3;grid-row:2}.zone.j{grid-column:4;grid-row:2}.zone.m{grid-column:4;grid-row:3}.arena{position:absolute;z-index:2;left:37%;top:28%;width:24%;height:22%;border:2px solid #9ca99a;background:#e4e9e0;border-radius:9px;display:grid;place-items:center;text-align:center;font-size:9px;font-weight:900;color:#556352;padding:4px}.map-legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}.legend{display:flex;align-items:center;gap:6px;font-size:10px;color:#626b60}.dot{width:9px;height:9px;border-radius:3px}.map-callout{position:absolute;z-index:5;right:14px;top:14px;background:#fff;border:1px solid var(--line);padding:8px 10px;border-radius:10px;box-shadow:var(--shadow);font-size:10px}.map-callout strong{display:block;font-size:16px;color:var(--green)}.side-stack{display:grid;gap:15px;align-content:start}.camera-list{display:grid;gap:9px;margin-top:13px}.camera-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11px}.camera-row span:last-child{font-weight:800;color:var(--maroon)}.notice{background:#fff9e9;border:1px solid #f0dfaa;color:#73540c;padding:13px 15px;border-radius:12px;font-size:12px;line-height:1.6;margin-top:15px}.feature-grid{grid-template-columns:repeat(3,1fr)}.feature-icon{width:38px;height:38px;border-radius:11px;background:#f5ebeb;color:var(--maroon);display:grid;place-items:center;font-size:18px;margin-bottom:13px}.feature h3{margin:0 0 7px}.feature p{font-size:12px;color:var(--muted);line-height:1.65;margin:0}.section-intro{max-width:800px;color:var(--muted);font-size:14px;line-height:1.7}.process-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:15px}.process-step{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}.process-step .num{width:29px;height:29px;border-radius:9px;background:#f5ebeb;color:var(--maroon);display:grid;place-items:center;font-weight:900;font-size:12px;margin-bottom:11px}.process-step h3{font-size:13px;margin:0 0 7px}.process-step p{font-size:11px;color:var(--muted);line-height:1.6;margin:0}.camera-plan{display:grid;grid-template-columns:1.1fr .9fr;gap:15px;margin-top:15px}.plan-map{background:#eef1eb;border:1px solid #e1e6dc;border-radius:14px;min-height:330px;position:relative;overflow:hidden;padding:20px}.plan-map svg{width:100%;height:100%;min-height:290px}.plan-list{display:grid;gap:8px}.plan-item{display:flex;gap:10px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:10px}.plan-item b{font-size:11px;color:var(--maroon);min-width:75px}.plan-item span{font-size:11px;color:#626b60;line-height:1.45}.two-col{grid-template-columns:1fr 1fr}.benefit-list{display:grid;gap:9px;margin-top:12px}.benefit{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.55;color:#535b63}.check{width:20px;height:20px;border-radius:6px;background:#e8f4ed;color:var(--green);display:grid;place-items:center;flex:0 0 auto;font-weight:900}.tag{display:inline-block;font-size:10px;font-weight:800;padding:5px 8px;border-radius:20px;background:#f5ebeb;color:var(--maroon)}.permit-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}.permit-box{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px}.permit-box h3{font-size:14px;margin:0 0 8px}.permit-box p{font-size:12px;color:#59616b;line-height:1.6;margin:0}.permit-box strong{color:var(--ink)}.investment-hero{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.investment-hero h2{font-size:28px;letter-spacing:-.04em;margin:8px 0}.price{font-size:42px;font-weight:950;color:var(--maroon);letter-spacing:-.06em}.price-label{font-size:11px;color:var(--muted)}.pitch-grid{grid-template-columns:repeat(3,1fr);margin-top:15px}.pitch-card p{font-size:12px;line-height:1.6;color:var(--muted)}.budget-row{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:center;margin:14px 0;font-size:12px}.budget-bar{height:8px;background:#eee;border-radius:10px;overflow:hidden}.budget-bar span{height:100%;display:block;background:var(--maroon)}.qa{border:1px solid var(--line);border-radius:12px;margin-top:9px;background:#fff;overflow:hidden}.qa summary{cursor:pointer;padding:15px 17px;font-weight:800;font-size:13px;list-style:none;display:flex;justify-content:space-between;gap:12px}.qa summary:after{content:"+";color:var(--maroon);font-size:18px}.qa[open] summary:after{content:"−"}.qa .answer{padding:0 17px 16px;font-size:12px;color:#59616b;line-height:1.7}.qa .answer strong{color:var(--ink)}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:15px}.step{border-top:3px solid var(--gold);background:white;border-radius:0 0 12px 12px;padding:15px}.step b{font-size:12px}.step p{font-size:11px;color:var(--muted);line-height:1.5}.code-card{background:#211719;color:#f4eaea;border-radius:13px;padding:17px;overflow:auto;font:11px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace}.code-card .goldtxt{color:#e5c66c}.footer{max-width:1240px;margin:0 auto;padding:0 30px 35px;color:#888;font-size:10px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.toast{position:fixed;bottom:20px;right:20px;background:#211719;color:white;padding:13px 17px;border-radius:10px;box-shadow:var(--shadow);font-size:12px;z-index:50;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.modal-backdrop{display:none;position:fixed;inset:0;background:rgba(15,10,10,.55);z-index:40;place-items:center;padding:20px}.modal-backdrop.show{display:grid}.modal{background:white;border-radius:18px;padding:25px;max-width:430px;width:100%;box-shadow:var(--shadow)}.modal h2{margin:0 0 7px;font-size:22px}.modal p{font-size:12px;line-height:1.6;color:var(--muted)}.modal input{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;margin:8px 0 14px}
+@media(max-width:900px){.nav{display:none;position:absolute;top:69px;left:0;right:0;background:#fff;padding:10px 18px 16px;border-bottom:1px solid var(--line);flex-direction:column}.nav.open{display:flex}.nav button{text-align:left}.menu-btn{display:block}.dashboard-grid,.camera-plan{grid-template-columns:1fr}.feature-grid,.pitch-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:repeat(3,1fr)}.investment-hero{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}}
+@media(max-width:600px){.page{padding-top:20px}.topbar{padding:0 15px}.demo-pill{display:none}.stats{grid-template-columns:1fr 1fr;gap:9px}.card{padding:15px}.stat-value{font-size:29px}.feature-grid,.pitch-grid,.permit-grid{grid-template-columns:1fr}.process-grid{grid-template-columns:1fr 1fr}.scenario-wrap{grid-template-columns:1fr 1fr}.visual-map{min-height:300px}.zone-grid{inset:19% 6% 17%;gap:4px}.zone small{font-size:7px}.zone b{font-size:11px}.arena{font-size:7px}.budget-row{grid-template-columns:1fr auto}.budget-row .budget-bar{grid-column:1/-1;grid-row:2}.section-head{align-items:start;flex-direction:column}.timeline{grid-template-columns:1fr 1fr}.price{font-size:36px}}
 </style>
 </head>
 <body>
 <div class="shell">
 <header class="topbar">
   <div class="brand"><div class="brand-mark">P</div><div>PARK 100<small>LOT 100 PARKING INTELLIGENCE</small></div></div>
-  <nav class="nav" id="nav">
-    <button class="active" data-page="dashboard">Live Demo</button>
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <button class="active" data-page="dashboard">Overview & Demo</button>
     <button data-page="how">How It Works</button>
-    <button data-page="sharks">Shark Pitch</button>
+    <button data-page="permits">Lot 100 Permits</button>
+    <button data-page="investment">Investment</button>
     <button data-page="questions">Q&amp;A</button>
   </nav>
-  <div class="top-right"><span class="demo-pill">PROTOTYPE · SIMULATED DATA</span><button class="menu-btn" id="menuBtn">☰</button></div>
+  <div class="top-right"><span class="demo-pill">PROTOTYPE · SIMULATED DATA</span><button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button></div>
 </header>
 
 <main>
@@ -31,163 +33,310 @@
     <div class="hero-content">
       <div class="eyebrow">Texas A&amp;M University · Lot 100</div>
       <h1>Stop searching.<br>Start parking.</h1>
-      <p>Park 100 turns parking uncertainty into useful information. See an at-a-glance view of availability, understand changing demand, and make a more informed decision before you arrive.</p>
-      <div class="hero-actions"><button class="btn btn-primary" onclick="document.getElementById('availabilityPanel').scrollIntoView({behavior:'smooth'})">Explore live demo ↓</button><button class="btn btn-light" onclick="showPage('sharks')">View the investment pitch</button></div>
+      <p>Park 100 is a proposed parking-information system designed to help Aggies make a better-informed decision before driving into Lot 100. Explore how availability could look under four different parking-demand conditions.</p>
+      <div class="hero-actions"><button class="btn btn-primary" onclick="document.getElementById('demoPanel').scrollIntoView({behavior:'smooth'})">Explore the parking demo ↓</button><button class="btn btn-light" onclick="showPage('how')">See how it works</button></div>
     </div>
   </div>
+
   <div class="grid stats">
-    <div class="card"><div class="stat-label">Lot capacity</div><div class="stat-value">3,883</div><div class="stat-note">Reported Lot 100 space count in team materials</div></div>
-    <div class="card"><div class="stat-label">Spaces available</div><div class="stat-value green" id="statAvailable">247</div><div class="stat-note">Illustrative prototype reading</div></div>
-    <div class="card"><div class="stat-label">Camera zones</div><div class="stat-value">10</div><div class="stat-note">Concept: coverage coordinated around entrances</div></div>
-    <div class="card"><div class="stat-label">Proposed investment</div><div class="stat-value">$350K</div><div class="stat-note">Team's preliminary project estimate</div></div>
+    <div class="card"><div class="stat-label">Official Lot 100 capacity</div><div class="stat-value">3,892</div><div class="stat-note">Total spaces shown on the Texas A&amp;M Lot 100 parking map.</div></div>
+    <div class="card"><div class="stat-label">Proposed camera coverage</div><div class="stat-value">10</div><div class="stat-note">Conceptual camera plan across Lot 100 sections and access points.</div></div>
+    <div class="card"><div class="stat-label">Prototype status</div><div class="stat-value" style="font-size:25px;color:var(--amber)">Simulation</div><div class="stat-note">No live camera feed or campus parking-system connection.</div></div>
   </div>
-  <div class="section-head"><div><div class="eyebrow">Product demonstration</div><h2>What is happening in Lot 100?</h2></div><p>Sample interface · Not connected to campus systems</p></div>
+
+  <div class="section-head" id="demoPanel"><div><div class="eyebrow">Interactive product demonstration</div><h2>What could Lot 100 look like at different demand levels?</h2></div><p>Choose a scenario to update the full demonstration.</p></div>
+  <div class="scenario-wrap" role="group" aria-label="Choose parking demand scenario">
+    <button class="scenario-btn" data-scenario="low" aria-pressed="false"><strong>Low demand</strong><span>Plenty of spaces open</span></button>
+    <button class="scenario-btn" data-scenario="moderate" aria-pressed="false"><strong>Moderate demand</strong><span>Healthy availability</span></button>
+    <button class="scenario-btn active" data-scenario="high" aria-pressed="true"><strong>High demand</strong><span>Fewer spaces remaining</span></button>
+    <button class="scenario-btn" data-scenario="full" aria-pressed="false"><strong>Nearly full</strong><span>Very limited availability</span></button>
+  </div>
   <div class="grid dashboard-grid">
     <div class="card map-card">
-      <div class="map-head"><div><h3>Lot 100 availability map</h3><p>Conceptual zone view of monitored parking spaces</p></div><span class="status">Demo active</span></div>
-      <div class="map" aria-label="Illustrative parking availability map">
-        <span class="map-label" style="top:8%;left:7%">REED ARENA SIDE</span>
-        <span class="map-label" style="bottom:7%;right:7%">LOT 100</span>
-        <div class="map-callout"><strong id="mapCount">247 open</strong><span>sample availability</span></div>
-        <div class="lot" id="lotGrid"></div>
+      <div class="map-head"><div><h3>Lot 100 section visualization</h3><p>Conceptual view of sections around Reed Arena and nearby facilities</p></div><span class="status amber" id="mapStatus">High demand</span></div>
+      <div class="visual-map" aria-label="Conceptual map of Lot 100 sections, not a surveyed site map">
+        <span class="map-label" style="top:5%;left:5%">NORTH / WEST CAMPUS</span>
+        <span class="map-label" style="bottom:5%;right:5%">SOUTH / TOM CHANDLER DR.</span>
+        <div class="map-callout"><strong id="mapCount">850 open</strong><span>simulated spaces</span></div>
+        <div class="zone-grid" id="zoneGrid">
+          <div class="zone a busy" data-zone="A"><b>100A</b><small>Reed Arena area</small><span class="cam">📷 C1</span></div>
+          <div class="zone b busy" data-zone="B"><b>100B</b><small>Reed Arena area</small><span class="cam">📷 C2</span></div>
+          <div class="zone c busy" data-zone="C"><b>100C</b><small>Reed Arena area</small><span class="cam">📷 C3</span></div>
+          <div class="zone d open" data-zone="D"><b>100D</b><small>Tennis Center side</small><span class="cam">📷 C4</span></div>
+          <div class="zone e busy" data-zone="E"><b>100E</b><small>Reed Arena area</small><span class="cam">📷 C5</span></div>
+          <div class="zone f busy" data-zone="F"><b>100F</b><small>Reed Arena area</small><span class="cam">📷 C6</span></div>
+          <div class="zone g busy" data-zone="G"><b>100G</b><small>Reed Arena area</small><span class="cam">📷 C7</span></div>
+          <div class="zone j open" data-zone="J"><b>100J</b><small>Olsen Field side</small><span class="cam">📷 C8</span></div>
+          <div class="zone m open" data-zone="M"><b>100M</b><small>Cushing Stadium side</small><span class="cam">📷 C9</span></div>
+        </div>
+        <div class="arena">REED<br>ARENA</div>
       </div>
-      <div class="map-legend"><span class="legend"><i class="dot" style="background:#2a9d68"></i>Available</span><span class="legend"><i class="dot" style="background:#a9b5a4"></i>Occupied / unavailable</span><span class="legend"><i class="dot" style="background:#d5a33c"></i>Changing status</span></div>
-      <div class="notice">This is a visual concept—not a surveyed map of individual stalls. A production system would require Transportation Services to validate stall locations, camera coverage, and data accuracy.</div>
+      <div class="map-legend"><span class="legend"><i class="dot" style="background:#d8f0e2"></i>More availability</span><span class="legend"><i class="dot" style="background:#f8e6c2"></i>Moderate availability</span><span class="legend"><i class="dot" style="background:#f1d6d6"></i>Limited availability</span><span class="legend"><i class="dot" style="background:#500000"></i>Proposed camera</span></div>
+      <div class="notice">This is a conceptual section diagram, not a navigational or surveyed map. Camera icons show proposed coverage only. The real camera locations and field of view would need to be assessed and approved by Transportation Services.</div>
     </div>
-    <div class="side-stack" id="availabilityPanel">
-      <div class="availability-card">
-        <div class="row-between"><div><div class="eyebrow">Current sample reading</div><div class="availability-number" id="available">247</div><div class="tiny">illustrative spaces available</div></div><div style="font-size:35px">🅿️</div></div>
-        <div class="progress"><span id="progressBar" style="width:6.36%"></span></div>
-        <div class="row-between tiny"><span id="percent">6.4% of stated capacity</span><span>3,883 total</span></div>
-        <div class="row-between" style="margin-top:17px"><span class="tiny">Last simulated update</span><strong class="tiny" id="lastUpdate">Just now</strong></div>
-        <div class="row-between" style="margin-top:14px;gap:7px"><button class="btn btn-dark" onclick="simulateUpdate()">↻ Refresh demo</button><button class="btn btn-outline" onclick="openNotify()">Notify me</button></div>
+    <div class="side-stack">
+      <div class="availability-card" aria-live="polite">
+        <div class="row-between"><div><div class="eyebrow" id="scenarioLabel">High-demand scenario</div><div class="availability-number" id="available">850</div><div class="tiny">simulated spaces available</div></div><div style="font-size:35px">🅿️</div></div>
+        <div class="progress" role="progressbar" aria-label="Percentage of Lot 100 capacity available" aria-valuemin="0" aria-valuemax="100" aria-valuenow="21.8" id="availabilityProgress"><span id="progressBar" style="width:21.8%"></span></div>
+        <div class="row-between tiny"><span id="percent">21.8% of capacity available</span><span>3,892 total</span></div>
+        <div class="row-between" style="margin-top:15px"><span class="tiny">Parking condition</span><strong class="tiny" id="condition">Busy · Plan extra time</strong></div>
+        <div class="demo-explanation" id="explanation">High demand: many spaces are occupied, but some availability remains. Students may need extra time to find a space, especially near their preferred section.</div>
       </div>
       <div class="card">
-        <div class="row-between"><h3>Camera network</h3><span class="status">Concept status</span></div>
-        <p class="card-sub">Illustrative monitoring zones—not installed hardware</p>
+        <div class="row-between"><h3>Proposed camera network</h3><span class="tag">10 cameras</span></div>
+        <p class="card-sub">Planned concept only — not installed or connected</p>
         <div class="camera-list">
-          <div class="camera-row"><span>Zone 01 · North entrance</span><span>● Online</span></div>
-          <div class="camera-row"><span>Zone 02 · Reed Arena side</span><span>● Online</span></div>
-          <div class="camera-row"><span>Zone 03 · Central section</span><span>● Online</span></div>
-          <div class="camera-row"><span>Zones 04–10 · Other coverage</span><span>● Planned</span></div>
+          <div class="camera-row"><span>C1–C3 · Sections 100A–C</span><span>Proposed</span></div>
+          <div class="camera-row"><span>C4 · Section 100D</span><span>Proposed</span></div>
+          <div class="camera-row"><span>C5–C7 · Sections 100E–G</span><span>Proposed</span></div>
+          <div class="camera-row"><span>C8–C9 · Sections 100J &amp; 100M</span><span>Proposed</span></div>
+          <div class="camera-row"><span>C10 · Shared access / overlap</span><span>Proposed</span></div>
         </div>
       </div>
     </div>
   </div>
-  <div class="section-head"><div><div class="eyebrow">Designed around the user</div><h2>Less uncertainty. More control.</h2></div></div>
+  <div class="section-head"><div><div class="eyebrow">Why this matters</div><h2>Less uncertainty for students. Better information for campus operations.</h2></div></div>
   <div class="grid feature-grid">
-    <div class="card feature"><div class="feature-icon">◉</div><h3>See availability</h3><p>Get an at-a-glance view of the number of open spaces before committing to the drive into the lot.</p></div>
-    <div class="card feature"><div class="feature-icon">⌁</div><h3>Understand demand</h3><p>Use availability trends and busy-period information to make better-informed arrival decisions.</p></div>
-    <div class="card feature"><div class="feature-icon">♧</div><h3>Stay informed</h3><p>Opt into notifications when the system detects a change that meets your chosen alert preference.</p></div>
+    <div class="card feature"><div class="feature-icon">◉</div><h3>Get to class with less stress</h3><p>Students can check the parking situation before leaving, helping them plan arrival time and reducing the chance that a long search makes them late.</p></div>
+    <div class="card feature"><div class="feature-icon">⌁</div><h3>Spend less time and fuel searching</h3><p>Better information could reduce unnecessary circling, idling, fuel use, and vehicle movement through busy parking areas.</p></div>
+    <div class="card feature"><div class="feature-icon">♧</div><h3>Support smarter operations</h3><p>Aggregated demand patterns could help Transportation Services understand busy periods, evaluate parking use, and plan future improvements.</p></div>
   </div>
 </section>
 
 <section class="page" id="how">
-  <div class="eyebrow">The product</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">A simple experience, powered by a complex system.</h1>
-  <p style="max-width:760px;color:var(--muted);line-height:1.7;font-size:14px">Park 100 is designed to make parking information easier to access—not to replace permits, change where people are allowed to park, or take over the university's parking operations.</p>
-  <div class="grid feature-grid" style="margin-top:24px">
-    <div class="card feature"><div class="feature-icon">01</div><h3>Detect</h3><p>Proposed AI-enabled cameras monitor designated parking areas and identify whether spaces appear occupied or available.</p></div>
-    <div class="card feature"><div class="feature-icon">02</div><h3>Process</h3><p>A backend system aggregates detections, timestamps updates, and translates camera observations into availability information.</p></div>
-    <div class="card feature"><div class="feature-icon">03</div><h3>Display</h3><p>The app presents a simple count and visual overview, with optional alerts and demand information for users.</p></div>
+  <div class="eyebrow">The product</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">A simple experience, powered by a coordinated system.</h1>
+  <p class="section-intro">Park 100 is an information layer. It would not sell permits, change permit permissions, reserve spaces, or replace Transportation Services. Its purpose is to estimate availability and make that information easier for students to understand before they arrive.</p>
+
+  <div class="section-head"><div><div class="eyebrow">The process, step by step</div><h2>From an empty parking space to a student's screen</h2></div></div>
+  <div class="process-grid">
+    <div class="process-step"><div class="num">01</div><h3>Camera observes</h3><p>Proposed cameras are positioned to view agreed-upon parking rows and entry/exit areas. They observe parking-space activity, not driver identity.</p></div>
+    <div class="process-step"><div class="num">02</div><h3>Computer vision classifies</h3><p>Software analyzes the image and estimates whether each monitored space is occupied, available, or uncertain. Unclear detections can be flagged instead of guessed.</p></div>
+    <div class="process-step"><div class="num">03</div><h3>Central system checks</h3><p>Zone results are time-stamped, checked for duplicate counts and stale camera feeds, and combined into a Lot 100 estimate. The system can show a confidence or last-updated indicator.</p></div>
+    <div class="process-step"><div class="num">04</div><h3>Website displays</h3><p>The student-facing website receives the approved availability estimate and presents a simple count, percentage, demand status, and section-level visual.</p></div>
+    <div class="process-step"><div class="num">05</div><h3>People make a decision</h3><p>Students use the information to plan when to leave and where to look. Transportation Services can review aggregated trends to inform operations.</p></div>
   </div>
-  <div class="section-head"><div><div class="eyebrow">A possible system architecture</div><h2>From the parking space to the user's phone</h2></div></div>
-  <div class="card" style="padding:25px">
-    <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:10px;text-align:center">
-      <div style="background:#f7f1f1;border-radius:12px;padding:17px"><div style="font-size:27px">📷</div><b style="font-size:12px">Camera zones</b><p class="tiny">Observe designated spaces</p></div>
-      <div style="display:grid;place-items:center;color:var(--gold);font-size:24px">→</div>
-      <div style="background:#f7f1f1;border-radius:12px;padding:17px"><div style="font-size:27px">⚙️</div><b style="font-size:12px">Processing layer</b><p class="tiny">Classify and aggregate</p></div>
-      <div style="display:grid;place-items:center;color:var(--gold);font-size:24px">→</div>
+  <div class="notice"><strong>Important technical boundary:</strong> Computer vision would estimate space occupancy; it would not automatically know whether a vehicle has the correct permit. Permit enforcement remains a separate Transportation Services function. A real system would need validation, privacy review, cybersecurity review, maintenance, and human oversight.</div>
+
+  <div class="section-head"><div><div class="eyebrow">Proposed 10-camera coverage</div><h2>Where could the cameras be placed?</h2></div><p>Conceptual coverage plan around Lot 100</p></div>
+  <div class="camera-plan">
+    <div class="plan-map">
+      <svg viewBox="0 0 600 390" role="img" aria-label="Conceptual Lot 100 camera coverage diagram showing sections A through G, J and M around Reed Arena">
+        <defs><pattern id="gridp" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M 12 0 L 0 0 0 12" fill="none" stroke="#d4ddd0" stroke-width="1"/></pattern></defs>
+        <rect x="8" y="8" width="584" height="374" rx="14" fill="url(#gridp)" stroke="#dce4d7"/>
+        <path d="M20 315 L580 315" stroke="#aeb9a8" stroke-width="22" stroke-linecap="round"/><text x="300" y="347" text-anchor="middle" fill="#586652" font-size="12" font-weight="700">TOM CHANDLER DRIVE (schematic)</text>
+        <rect x="230" y="130" width="150" height="90" rx="12" fill="#dfe6dc" stroke="#859681" stroke-width="2"/><text x="305" y="168" text-anchor="middle" fill="#52634f" font-size="16" font-weight="800">REED</text><text x="305" y="188" text-anchor="middle" fill="#52634f" font-size="16" font-weight="800">ARENA</text>
+        <g fill="#f5f8f2" stroke="#9aaa94" stroke-width="2" font-size="15" font-weight="800" text-anchor="middle">
+          <rect x="260" y="28" width="100" height="60" rx="8"/><text x="310" y="64" fill="#425440">100A</text>
+          <rect x="145" y="95" width="76" height="55" rx="8"/><text x="183" y="128" fill="#425440">100B</text>
+          <rect x="48" y="165" width="105" height="62" rx="8"/><text x="100" y="202" fill="#425440">100C</text>
+          <rect x="42" y="255" width="105" height="45" rx="8"/><text x="95" y="283" fill="#425440">100D</text>
+          <rect x="160" y="245" width="90" height="55" rx="8"/><text x="205" y="278" fill="#425440">100E</text>
+          <rect x="270" y="245" width="90" height="55" rx="8"/><text x="315" y="278" fill="#425440">100F</text>
+          <rect x="390" y="220" width="90" height="60" rx="8"/><text x="435" y="256" fill="#425440">100G</text>
+          <rect x="440" y="85" width="100" height="55" rx="8"/><text x="490" y="118" fill="#425440">100J</text>
+          <rect x="465" y="155" width="85" height="45" rx="8"/><text x="507" y="183" fill="#425440">100M</text>
+        </g>
+        <g fill="#500000" stroke="#fff" stroke-width="2">
+          <circle cx="310" cy="38" r="13"/><circle cx="160" cy="105" r="13"/><circle cx="65" cy="175" r="13"/><circle cx="60" cy="265" r="13"/><circle cx="175" cy="255" r="13"/><circle cx="285" cy="255" r="13"/><circle cx="405" cy="230" r="13"/><circle cx="455" cy="95" r="13"/><circle cx="480" cy="165" r="13"/><circle cx="390" cy="185" r="13"/>
+        </g>
+        <g fill="#fff" font-size="10" font-weight="900" text-anchor="middle"><text x="310" y="42">1</text><text x="160" y="109">2</text><text x="65" y="179">3</text><text x="60" y="269">4</text><text x="175" y="259">5</text><text x="285" y="259">6</text><text x="405" y="234">7</text><text x="455" y="99">8</text><text x="480" y="169">9</text><text x="390" y="189">10</text></g>
+        <text x="22" y="28" fill="#687565" font-size="10" font-weight="800">NORTH / WEST CAMPUS</text>
+      </svg>
+      <p class="tiny">Schematic only. Section positions are simplified to explain the coverage idea and are not a surveyed installation drawing.</p>
     </div>
-    <div class="grid" style="grid-template-columns:1fr 1fr;gap:10px;text-align:center;margin-top:10px">
-      <div style="background:#f1f5f2;border-radius:12px;padding:17px"><div style="font-size:27px">🗄️</div><b style="font-size:12px">Availability service</b><p class="tiny">Store counts and update status</p></div>
-      <div style="background:#f1f5f2;border-radius:12px;padding:17px"><div style="font-size:27px">📱</div><b style="font-size:12px">Park 100 app</b><p class="tiny">Show counts and send alerts</p></div>
+    <div class="plan-list">
+      <div class="plan-item"><b>Camera 1</b><span>100A: monitor the northern Reed Arena-side section.</span></div>
+      <div class="plan-item"><b>Camera 2</b><span>100B: monitor the northwest parking section.</span></div>
+      <div class="plan-item"><b>Camera 3</b><span>100C: cover the western parking rows.</span></div>
+      <div class="plan-item"><b>Camera 4</b><span>100D: cover the tennis-center-side section.</span></div>
+      <div class="plan-item"><b>Camera 5</b><span>100E: monitor the southwest Reed Arena-side rows.</span></div>
+      <div class="plan-item"><b>Camera 6</b><span>100F: monitor the southern section.</span></div>
+      <div class="plan-item"><b>Camera 7</b><span>100G: cover the southeast Reed Arena-side section.</span></div>
+      <div class="plan-item"><b>Camera 8</b><span>100J: cover the Olsen Field-side section.</span></div>
+      <div class="plan-item"><b>Camera 9</b><span>100M: cover the Cushing Stadium-side section.</span></div>
+      <div class="plan-item"><b>Camera 10</b><span>Shared view of a selected entrance/exit or overlap area to help verify movement and reduce counting gaps.</span></div>
     </div>
-    <p class="tiny" style="margin:16px 0 0">Conceptual architecture only. Final camera placement, connectivity, data retention, accuracy standards, cybersecurity, accessibility, and integration approach would be determined with Texas A&amp;M Transportation Services and technical partners.</p>
   </div>
-  <div class="section-head"><div><div class="eyebrow">Diffusion of innovation</div><h2>Why people could adopt Park 100</h2></div></div>
+  <div class="notice">The proposed 10-camera arrangement is an initial planning concept, not a claim that ten cameras are sufficient or that these are approved mounting points. A site walk, camera field-of-view study, power/network review, and consultation with Transportation Services would determine the final design.</div>
+
+  <div class="section-head"><div><div class="eyebrow">Diffusion of innovation</div><h2>Why students and the university could adopt it</h2></div></div>
   <div class="grid feature-grid">
-    <div class="card"><h3>Relative advantage</h3><p class="feature p">Reduces uncertainty, unnecessary circling, wasted time, and potentially wasted fuel.</p></div>
-    <div class="card"><h3>Compatibility</h3><p class="feature p">Works with existing parking permits and routines while extending the idea of live garage counts to a surface lot.</p></div>
-    <div class="card"><h3>Low user complexity</h3><p class="feature p">The backend may be technically sophisticated, but the intended user flow is simple: open, check, decide.</p></div>
-    <div class="card"><h3>Trialability</h3><p class="feature p">Start with a limited pilot in Lot 100, invite frequent users, and refine the experience using measured feedback.</p></div>
-    <div class="card"><h3>Observability</h3><p class="feature p">Make benefits visible through measured search time, user feedback, availability accuracy, and usage trends.</p></div>
-    <div class="card"><h3>Partnership</h3><p class="feature p">Transportation Services would be a key partner for access, operational alignment, technical review, and a credible pilot.</p></div>
+    <div class="card"><h3>Relative advantage</h3><p class="feature p">Students could spend less time circling, reduce unnecessary fuel use, and make more informed decisions about when to leave. More predictable parking may help students arrive to class on time and support attendance. These are expected benefits to measure, not guaranteed outcomes.</p></div>
+    <div class="card"><h3>Compatibility</h3><p class="feature p">The tool adds information to existing parking routines. It does not replace permits or change where a person is authorized to park.</p></div>
+    <div class="card"><h3>Low user complexity</h3><p class="feature p">The technology is behind the scenes. The student experience is simple: open the website, check the demand level, and plan accordingly.</p></div>
+    <div class="card"><h3>Trialability</h3><p class="feature p">A limited pilot can test one defined area before any wider rollout. Feedback can guide improvements.</p></div>
+    <div class="card"><h3>Observability</h3><p class="feature p">Results can be evaluated through detection accuracy, average search time, user feedback, and changes in repeated circulation.</p></div>
+    <div class="card"><h3>Long-term value</h3><p class="feature p">If the pilot works, better demand information may help avoid repeated search-related vehicle movement and support data-informed planning. Future savings would depend on verified operating costs and measurable results.</p></div>
+  </div>
+
+  <div class="section-head"><div><div class="eyebrow">Who benefits?</div><h2>Value for students and Transportation Services</h2></div></div>
+  <div class="grid two-col">
+    <div class="card"><div class="tag">Student benefits</div><h3 style="margin-top:12px">More predictable trips to campus</h3><div class="benefit-list">
+      <div class="benefit"><span class="check">✓</span><span>Spend less time driving around looking for an open space.</span></div>
+      <div class="benefit"><span class="check">✓</span><span>Potentially save fuel and reduce unnecessary idling.</span></div>
+      <div class="benefit"><span class="check">✓</span><span>Make better decisions about departure time and reduce the risk of arriving late to class.</span></div>
+      <div class="benefit"><span class="check">✓</span><span>Reduce the stress and uncertainty associated with busy parking periods.</span></div>
+    </div></div>
+    <div class="card"><div class="tag">Transportation Services benefits</div><h3 style="margin-top:12px">Better visibility into parking demand</h3><div class="benefit-list">
+      <div class="benefit"><span class="check">✓</span><span>See aggregated patterns by section and time of day.</span></div>
+      <div class="benefit"><span class="check">✓</span><span>Identify recurring congestion and high-demand periods.</span></div>
+      <div class="benefit"><span class="check">✓</span><span>Use pilot data to inform future parking, communication, and mobility decisions.</span></div>
+      <div class="benefit"><span class="check">✓</span><span>Potentially reduce search-related circulation, helping limit congestion and emissions.</span></div>
+    </div></div>
+  </div>
+
+  <div class="section-head"><div><div class="eyebrow">Website handoff for Canva</div><h2>How the website itself was made</h2></div></div>
+  <div class="card">
+    <p class="section-intro" style="margin-top:0">This website is a front-end prototype built with three standard web technologies. This summary is designed so Allie can screenshot it or adapt it into a Canva slide.</p>
+    <div class="code-card"><span class="goldtxt">HTML</span>  = page structure (sections, buttons, maps, Q&amp;A)<br><span class="goldtxt">CSS</span>   = visual design (Texas A&amp;M-inspired colors, layout, mobile styling)<br><span class="goldtxt">JavaScript</span> = interaction (scenario buttons, changing counts, progress bar, map colors)<br><br><span class="goldtxt">User clicks a scenario</span> → JavaScript loads its sample values → page updates the count, percentage, status, explanation and section visualization.</div>
+    <div class="notice">The current prototype runs in the browser using sample data. A production version would need an approved camera/vision system, secure backend service, and data connection before it could show actual parking availability.</div>
   </div>
 </section>
 
-<section class="page" id="sharks">
-  <div class="eyebrow">The investment opportunity</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0 20px">A smarter way to approach Lot 100.</h1>
-  <div class="pitch-hero">
-    <div><div class="eyebrow">Park 100 · Proposed pilot investment</div><h1>Turn parking uncertainty into actionable information.</h1><p style="font-size:13px;line-height:1.7;color:var(--muted);max-width:620px">We are seeking support to develop and pilot a parking-availability system for Lot 100, beginning with technical validation, camera coverage planning, and a user-centered app experience.</p></div>
+<section class="page" id="permits">
+  <div class="eyebrow">Current parking context</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">Understanding Lot 100 permits.</h1>
+  <p class="section-intro">Park 100 is an information concept, not a permit system. Students must always follow their assigned permit, posted signs, and Transportation Services guidance. The following summary reflects the 2026–27 Lot 100 changes announced by Texas A&amp;M.</p>
+  <div class="notice"><strong>Effective August 24, 2026:</strong> Several sections surrounding Reed Arena changed from Any Valid Permit (AVP) access to Lot 100 permit-only during weekday daytime hours.</div>
+  <div class="permit-grid">
+    <div class="permit-box"><h3>Lot 100 permit required</h3><p><strong>Sections 100A–C and 100E–G</strong> require a Lot 100 permit Monday through Friday, 6:00 a.m. to 5:00 p.m.</p></div>
+    <div class="permit-box"><h3>Remain Any Valid Permit areas</h3><p><strong>Sections 100D, 100J, and 100M</strong> remain available for Any Valid Permit parking, subject to event restrictions and posted rules.</p></div>
+    <div class="permit-box"><h3>Night and weekend parking</h3><p>All Lot 100 sections continue to allow Night/Weekend parking after 5:00 p.m. with a valid permit, subject to restrictions.</p></div>
+    <div class="permit-box"><h3>Overnight restriction</h3><p><strong>No overnight parking from 2:00 a.m. to 5:00 a.m.</strong> in Lot 100.</p></div>
+  </div>
+  <div class="section-head"><div><div class="eyebrow">Why this matters to Park 100</div><h2>Availability is not the same as permission.</h2></div></div>
+  <div class="card">
+    <p class="section-intro" style="margin-top:0">A space may appear physically open, but that does not mean every permit holder is allowed to park there. Park 100 would show estimated physical availability only. Students would still need to confirm that their permit is valid for the specific section and time.</p>
+    <div class="benefit-list">
+      <div class="benefit"><span class="check">✓</span><span>Park 100 does not verify a driver's permit.</span></div>
+      <div class="benefit"><span class="check">✓</span><span>Park 100 does not reserve a space or guarantee that one will remain open.</span></div>
+      <div class="benefit"><span class="check">✓</span><span>Special events and game days may change normal parking access; always check event instructions.</span></div>
+    </div>
+  </div>
+  <div class="section-head"><div><div class="eyebrow">Official information</div><h2>Check the latest rules before parking.</h2></div></div>
+  <div class="card">
+    <p class="tiny">Texas A&amp;M Transportation Services links:</p>
+    <p><a href="https://parking.tamu.edu/Parking/faqpermit/change.aspx" target="_blank" rel="noopener">Parking Changes This Permit Year — official permit rules</a></p>
+    <p><a href="https://transit.tamu.edu/About/campusprojects/2026-lot100.aspx" target="_blank" rel="noopener">Lot 100 Updates — official project information</a></p>
+    <p><a href="https://transport.tamu.edu/WebFS/Transport/Maps/lots/100all.pdf" target="_blank" rel="noopener">Official Lot 100 parking map (PDF)</a></p>
+  </div>
+</section>
+
+<section class="page" id="investment">
+  <div class="eyebrow">Separate investment proposal</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0 20px">The investment behind the idea.</h1>
+  <div class="investment-hero">
+    <div><div class="eyebrow">Park 100 · Preliminary pilot proposal</div><h2>Turn parking uncertainty into actionable information.</h2><p class="section-intro">A proposed investment would support technical validation, camera coverage planning, software development, installation, and a measured pilot in Lot 100.</p></div>
     <div><div class="price">$350,000</div><div class="price-label">Preliminary team estimate · Not a vendor quote</div></div>
   </div>
   <div class="grid pitch-grid">
-    <div class="card pitch-card"><div class="eyebrow">The problem</div><h3>Students cannot plan around what they cannot see.</h3><p>People may arrive early, circle the lot, spend time and fuel searching, or risk being late. The group describes this as a recurring daily frustration for Lot 100 users.</p></div>
-    <div class="card pitch-card"><div class="eyebrow">The solution</div><h3>Give users a clearer picture before they park.</h3><p>AI-enabled camera zones would estimate space availability and send aggregated information to a simple mobile interface.</p></div>
-    <div class="card pitch-card"><div class="eyebrow">The opportunity</div><h3>Start with one high-need location.</h3><p>Lot 100 provides a defined pilot environment. If the system proves accurate, useful, and operationally feasible, the model could inform future surface-lot deployments.</p></div>
+    <div class="card pitch-card"><div class="eyebrow">The problem</div><h3>Students cannot plan around what they cannot see.</h3><p>People may arrive early, circle the lot, spend time and fuel searching, or risk being late to class.</p></div>
+    <div class="card pitch-card"><div class="eyebrow">The solution</div><h3>Give users a clearer picture before they park.</h3><p>Proposed camera zones and computer vision would estimate space availability and send aggregated information to a simple website.</p></div>
+    <div class="card pitch-card"><div class="eyebrow">The opportunity</div><h3>Start with one high-need location.</h3><p>Lot 100 provides a defined pilot environment. If the system proves accurate, useful, and feasible, the university could evaluate future applications.</p></div>
   </div>
-  <div class="section-head"><div><div class="eyebrow">Investment planning</div><h2>How the $350,000 could be evaluated</h2></div><p>Illustrative planning categories—not a final budget</p></div>
+  <div class="section-head"><div><div class="eyebrow">Investment planning</div><h2>How the $350,000 could be evaluated</h2></div><p>Illustrative planning categories — not a final budget</p></div>
   <div class="card">
-    <p class="card-sub">A credible investment request should be supported by vendor quotes, site assessments, installation estimates, and ongoing operating costs. The breakdown below is a discussion framework only.</p>
+    <p class="card-sub">A credible investment request should be supported by vendor quotes, site assessments, installation estimates, and ongoing operating costs. This breakdown is a discussion framework only.</p>
     <div class="budget-row"><b>Camera hardware &amp; installation</b><div class="budget-bar"><span style="width:34%"></span></div><strong>34%</strong></div>
-    <div class="budget-row"><b>Software &amp; app development</b><div class="budget-bar"><span style="width:28%"></span></div><strong>28%</strong></div>
+    <div class="budget-row"><b>Software &amp; website development</b><div class="budget-bar"><span style="width:28%"></span></div><strong>28%</strong></div>
     <div class="budget-row"><b>Network, power &amp; integration</b><div class="budget-bar"><span style="width:18%"></span></div><strong>18%</strong></div>
     <div class="budget-row"><b>Testing, security &amp; contingency</b><div class="budget-bar"><span style="width:20%"></span></div><strong>20%</strong></div>
-    <div class="notice">Do not present these percentages as confirmed costs. They are a placeholder allocation to show the categories that must be priced before the university could make an informed decision.</div>
+    <div class="notice">These percentages are placeholders, not confirmed costs. They show categories that must be priced before a university investment decision.</div>
   </div>
-  <div class="section-head"><div><div class="eyebrow">Pilot roadmap</div><h2>Prove it at Lot 100, then evaluate what is next.</h2></div></div>
+  <div class="section-head"><div><div class="eyebrow">Future financial value</div><h2>How could this save money over time?</h2></div></div>
+  <div class="grid feature-grid">
+    <div class="card"><h3>Less unnecessary driving</h3><p class="feature p">If users circle less, they may use less fuel and create less search-related congestion. The direct fuel savings mainly benefit drivers; campus-wide benefits would need measurement.</p></div>
+    <div class="card"><h3>Better planning decisions</h3><p class="feature p">Aggregated demand data could help Transportation Services identify where and when pressure occurs before considering costly capacity or operational changes.</p></div>
+    <div class="card"><h3>Evaluate before expanding</h3><p class="feature p">A pilot can reveal whether the system is worth maintaining or scaling. This staged approach may help avoid investing broadly in technology that has not yet proven its value.</p></div>
+  </div>
+  <div class="notice"><strong>Financial honesty:</strong> The project cannot yet claim a specific return on investment or guaranteed university savings. A real analysis must include installation, software, connectivity, maintenance, staffing, replacement, and support costs, then compare those costs with measured benefits.</div>
+  <div class="section-head"><div><div class="eyebrow">Pilot roadmap</div><h2>Prove it at Lot 100, then decide what comes next.</h2></div></div>
   <div class="timeline">
-    <div class="step"><b>1 · Partner &amp; assess</b><p>Work with Transportation Services to validate requirements, site layout, permissions, and feasibility.</p></div>
-    <div class="step"><b>2 · Build &amp; install</b><p>Develop a limited system and install agreed-upon camera coverage in a defined pilot area.</p></div>
-    <div class="step"><b>3 · Test &amp; measure</b><p>Compare system estimates with ground truth; gather user feedback and measure performance.</p></div>
-    <div class="step"><b>4 · Decide &amp; scale</b><p>Use evidence to decide whether to improve, expand, pause, or discontinue the pilot.</p></div>
+    <div class="step"><b>1 · Partner &amp; assess</b><p>Work with Transportation Services to validate requirements, lot layout, permissions, and feasibility.</p></div>
+    <div class="step"><b>2 · Build &amp; test</b><p>Develop a limited system and test camera views, lighting, connectivity, and detection accuracy.</p></div>
+    <div class="step"><b>3 · Measure results</b><p>Compare system estimates with verified occupancy; gather user feedback and measure search-time changes.</p></div>
+    <div class="step"><b>4 · Decide &amp; scale</b><p>Use evidence to improve, expand, pause, or discontinue the pilot.</p></div>
   </div>
   <div class="section-head"><div><div class="eyebrow">How success is measured</div><h2>Evidence before expansion.</h2></div></div>
   <div class="grid pitch-grid">
-    <div class="card"><h3>Detection accuracy</h3><p class="card-sub">How closely the displayed availability matches verified occupancy counts.</p></div>
-    <div class="card"><h3>Search time</h3><p class="card-sub">Whether pilot users spend less time searching compared with a baseline.</p></div>
-    <div class="card"><h3>User adoption</h3><p class="card-sub">Repeat usage, notification engagement, and user-reported usefulness.</p></div>
+    <div class="card"><h3>Detection accuracy</h3><p class="card-sub">How closely the displayed estimate matches verified occupancy counts.</p></div>
+    <div class="card"><h3>Search time</h3><p class="card-sub">Whether pilot users spend less time searching than before.</p></div>
+    <div class="card"><h3>Attendance &amp; user experience</h3><p class="card-sub">Whether students report more predictable arrival and fewer parking-related delays.</p></div>
   </div>
-  <div class="notice" style="margin-top:18px">Important: Park 100 is a student innovation concept and interactive prototype. It is not an approved Texas A&amp;M system, does not currently access Transportation Services data, and does not provide real-time parking guidance. Any camera-based monitoring, plate recognition, enforcement, or integration would require university review, privacy and security assessment, and formal authorization.</div>
 </section>
 
 <section class="page" id="questions">
-  <div class="eyebrow">Prepare for the Sharks</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">Questions worth being ready for.</h1>
-  <p style="font-size:13px;color:var(--muted);max-width:740px;line-height:1.7">Use these talking points as a starting point. Keep the distinction clear between what the prototype demonstrates and what would require a real partnership, technical validation, and funding.</p>
-  <details class="qa" open><summary>Does this innovation already exist?</summary><div class="answer">Texas A&amp;M Transportation Services already provides live availability information for parking garages. Park 100 proposes extending that kind of visibility to a surface lot, beginning with Lot 100. The distinction is not simply “an app instead of a website”; the key proposed advancement is surface-lot occupancy information where users currently lack the same visibility. The team should verify current Transportation Services features before presenting this as a definitive comparison.</div></details>
-  <details class="qa"><summary>Will a partnership with Texas A&amp;M Transportation Services be required?</summary><div class="answer"><strong>Yes, a formal partnership would be essential for a real deployment.</strong> Transportation Services would need to help validate the lot layout, operational requirements, installation permissions, connectivity, data integration, accessibility, privacy, and enforcement policies. Park 100 is intended to complement the existing parking system, not replace it.</div></details>
-  <details class="qa"><summary>What is the biggest obstacle?</summary><div class="answer">The largest obstacles are the technical infrastructure, cost, time, and operational coordination required to reliably monitor a large surface lot. Camera placement, lighting and weather conditions, connectivity, power, software accuracy, maintenance, and privacy/security all need to be evaluated. The user interface can remain simple even when the backend is complex.</div></details>
-  <details class="qa"><summary>What is the relative advantage?</summary><div class="answer">The explicit advantage is giving drivers better information before and during their trip into Lot 100, potentially reducing unnecessary circling and time spent searching. The implicit advantage is improved predictability: students may be able to make better decisions about when to leave, whether to stay on campus between classes, and how to use their time. Those benefits should be tested rather than promised as guaranteed outcomes.</div></details>
-  <details class="qa"><summary>What is the compatibility?</summary><div class="answer">Park 100 is designed to work with the existing parking system. It would not require users to change their permits, assigned parking location, or daily routines. It would add an information layer to the current experience and could complement the garage availability tools that already exist.</div></details>
-  <details class="qa"><summary>What is the complexity?</summary><div class="answer">The technical system is complex, but the intended user experience is not. Cameras and backend software would estimate availability; users would simply open the app, view the information, and decide how to proceed. The project must still demonstrate that the system can deliver accurate information reliably.</div></details>
-  <details class="qa"><summary>What is trialability?</summary><div class="answer">Park 100 could begin with a limited pilot in a defined section of Lot 100. Frequent Lot 100 users—especially students who park there regularly—could test the interface, compare displayed availability with what they observe, and provide feedback. A staged pilot limits risk and gives the team evidence before expanding coverage.</div></details>
-  <details class="qa"><summary>What is observability?</summary><div class="answer">The results should be visible and measurable. Users could see availability information and notice whether it helps them plan. The university could evaluate changes in average parking search time, accuracy of displayed counts, app engagement, and user satisfaction. Sharing pilot results would help others judge the value of the innovation.</div></details>
-  <details class="qa"><summary>Does the cost-benefit analysis make economic sense?</summary><div class="answer">That cannot be confirmed from the current estimate alone. The proposed $350,000 is a preliminary team figure, not a verified quote. A proper analysis would compare equipment, installation, software, connectivity, maintenance, staffing, replacement, and operating costs against measurable benefits such as time saved, reduced circling, improved user experience, and better operational data. A pilot and vendor estimates are needed before claiming a financial return.</div></details>
-  <details class="qa"><summary>How will innovators and early adopters be included?</summary><div class="answer">Recruit frequent Lot 100 users to participate in early usability testing. They can help identify confusing screens, test alert preferences, report inaccurate availability, and suggest improvements. Their feedback can inform revisions before the pilot is offered to a wider group.</div></details>
-  <details class="qa"><summary>How will Park 100 be marketed?</summary><div class="answer">A university partnership would provide the most credible path to promotion. If approved, the pilot could be introduced through Transportation Services communications, student organizations, campus digital channels, and signage near Lot 100. Marketing should clearly explain that availability is an estimate and direct users to follow all posted parking rules.</div></details>
-  <div class="section-head"><div><div class="eyebrow">A strong closing thought</div><h2>We are not asking people to change where they park.</h2></div></div>
-  <div class="hero" style="padding:30px"><div class="hero-content"><h1 style="font-size:clamp(25px,4vw,39px)">We are giving them better information about where they already park.</h1><p>Park 100 starts with a familiar frustration at Lot 100 and proposes a practical question: what if drivers could make a more informed decision before they start circling?</p><div class="hero-actions"><button class="btn btn-primary" onclick="showPage('dashboard')">Return to product demo</button></div></div></div>
+  <div class="eyebrow">Prepare for questions</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">Questions worth being ready for.</h1>
+  <p class="section-intro">The strongest answers are straightforward: explain who needs the system, what it actually does, what is still a proposal, and how the team would prove that it works.</p>
+  <details class="qa" open><summary>Who would use Park 100 first, by name?</summary><div class="answer"><strong>The first organizational user should be Texas A&amp;M Transportation Services</strong>, especially the staff responsible for parking operations, Lot 100, and parking technology. The first end users would be students and employees who regularly park in Lot 100, particularly Lot 100 permit holders. A small group of frequent users could participate in an initial pilot.</div></details>
+  <details class="qa"><summary>Why would Transportation Services switch or adopt it?</summary><div class="answer">Park 100 would not ask Transportation Services to replace its current permit or enforcement systems. It offers a possible additional source of occupancy information for a surface lot. The reason to adopt it would be evidence that the information is accurate, useful to drivers, operationally manageable, and worth its full lifecycle cost.</div></details>
+  <details class="qa"><summary>What is the hardest part?</summary><div class="answer">The hardest part is not building the website. It is reliably detecting open spaces across a large outdoor lot under changing lighting, weather, vehicle sizes, and camera angles. The team would also need university approval, reliable power and network access, privacy and cybersecurity review, maintenance planning, and a way to verify accuracy.</div></details>
+  <details class="qa"><summary>How will you know it works?</summary><div class="answer">Run a controlled pilot and compare the system's availability estimates with manual ground-truth counts at scheduled times. Measure detection accuracy, stale or missing camera data, average time spent searching, user adoption, student feedback, and parking-related arrival delays. Set success thresholds with Transportation Services before the pilot begins.</div></details>
+  <details class="qa"><summary>How did you make the website?</summary><div class="answer">The prototype was built with <strong>HTML, CSS, and JavaScript</strong>. HTML creates the page sections and buttons, CSS controls the Texas A&amp;M-inspired design and responsive layout, and JavaScript makes the demo interactive. When a user selects Low, Moderate, High, or Nearly Full, JavaScript updates the sample space count, percentage, progress bar, status, explanation, and section visualization. The current website uses simulated data; it is not connected to cameras or a live parking database.</div></details>
+  <details class="qa"><summary>Does Park 100 show live parking data?</summary><div class="answer"><strong>No.</strong> The website is a working demonstration of how a future system could look. All four parking scenarios use simulated values. No proposed cameras are installed or connected, and the site does not receive data from Texas A&amp;M Transportation Services.</div></details>
+  <details class="qa"><summary>Does this innovation already exist?</summary><div class="answer">Texas A&amp;M provides parking information and live availability for some facilities, including garages. Park 100's proposed focus is estimating availability in a surface lot such as Lot 100. The team should describe this as a proposed extension of parking information rather than claiming that no parking availability tools exist.</div></details>
+  <details class="qa"><summary>Why start with Lot 100?</summary><div class="answer">Lot 100 is a large, recognizable parking area with a stated capacity of 3,892 spaces and multiple sections around Reed Arena and nearby athletic facilities. It provides a defined setting to test whether section-level availability information would be useful. Transportation Services would still need to confirm the best pilot boundaries.</div></details>
+  <details class="qa"><summary>How does computer vision know whether a space is open?</summary><div class="answer">A camera captures an image of a designated parking area. Computer-vision software analyzes the image and classifies each monitored space as likely occupied, likely available, or uncertain. The system time-stamps the result and combines it with other camera zones. It should flag low-confidence detections and avoid presenting uncertain information as fact.</div></details>
+  <details class="qa"><summary>Will the cameras identify drivers or read license plates?</summary><div class="answer">That is not part of the proposed Park 100 concept. The intended purpose is to estimate whether spaces are occupied, not identify people or enforce permits. Any camera deployment would require university privacy, legal, security, and operational review, including decisions about what imagery is processed, retained, or discarded.</div></details>
+  <details class="qa"><summary>What is the relative advantage?</summary><div class="answer">Students could reduce unnecessary circling, save time and potentially fuel, and make a more informed decision about when to leave. Better arrival planning may help students get to class on time and support attendance. Transportation Services could gain aggregated demand information to guide operations. These outcomes must be measured during a pilot rather than promised in advance.</div></details>
+  <details class="qa"><summary>How could the university save money in the future?</summary><div class="answer">The system could help the university understand when and where parking demand is highest, potentially supporting better decisions about staffing, communication, and future capacity planning. A pilot may also prevent premature expansion by showing whether the system delivers enough value to justify its operating costs. Any savings would need to be calculated from actual data and lifecycle expenses.</div></details>
+  <details class="qa"><summary>What is the compatibility?</summary><div class="answer">Park 100 is designed to complement the existing parking system. It would not change a student's permit, assigned parking location, or parking rules. The website would show estimated physical availability, while users would remain responsible for checking whether their permit is valid in that section.</div></details>
+  <details class="qa"><summary>What is the biggest obstacle to adoption?</summary><div class="answer">Transportation Services would need confidence that the system is accurate, secure, privacy-conscious, reliable in outdoor conditions, and affordable to maintain. A small pilot with clear performance measures is a more realistic first step than proposing an immediate campus-wide installation.</div></details>
+  <details class="qa"><summary>How much will it cost?</summary><div class="answer">The $350,000 figure is a preliminary team estimate, not a vendor quote or approved university budget. Hardware, installation, software, network access, testing, security, maintenance, and replacement costs all need professional estimates before a final budget can be presented.</div></details>
+  <details class="qa"><summary>What happens if the camera cannot tell whether a space is open?</summary><div class="answer">The system should mark that detection as uncertain, use the last verified update only if it is still within an approved freshness window, and show users when information may be delayed. A reliable system should communicate uncertainty rather than invent a count.</div></details>
+  <details class="qa"><summary>How will you introduce Park 100 to students?</summary><div class="answer">If the university approves a pilot, frequent Lot 100 users could test it first. Transportation Services could then share the pilot through its website, campus communications, student organizations, and signage near the lot. The message should explain that counts are estimates and do not guarantee a space or permit access.</div></details>
+
+  <div class="section-head"><div><div class="eyebrow">The point of the project</div><h2>Make parking easier to understand — not more complicated.</h2></div></div>
+  <div class="hero" style="padding:30px"><div class="hero-content"><h1 style="font-size:clamp(25px,4vw,39px)">We are not changing where people are allowed to park. We are helping them make a better-informed decision before they arrive.</h1><p>Park 100 starts with a familiar frustration at Lot 100 and asks a practical question: what if students could see a useful estimate of parking availability before they start circling?</p><div class="hero-actions"><button class="btn btn-primary" onclick="showPage('dashboard')">Return to parking demo</button></div></div></div>
 </section>
 </main>
-<footer class="footer"><span>© 2026 Park 100 · Student innovation prototype</span><span>Not affiliated with or endorsed by Texas A&amp;M University. Demonstration data only.</span></footer>
+<footer class="footer"><span>© 2026 Park 100 · Student innovation prototype</span><span>Not affiliated with or endorsed by Texas A&amp;M University. All demo counts and proposed cameras are illustrative.</span></footer>
 </div>
 
-<div class="modal-backdrop" id="notifyModal"><div class="modal"><div class="eyebrow">Demo notification</div><h2>Get an availability alert</h2><p>This prototype does not send real notifications. Entering an email demonstrates the proposed opt-in flow only.</p><input type="email" id="emailInput" placeholder="you@example.com"><div class="row-between"><button class="btn btn-outline" onclick="closeNotify()">Cancel</button><button class="btn btn-dark" onclick="subscribeDemo()">Save demo preference</button></div></div></div>
-<div class="toast" id="toast"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
-const pages=[...document.querySelectorAll('.page')];
-function showPage(id){pages.forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('nav').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});}
-document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
-document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
-let available=247;
-function renderSpaces(){const grid=document.getElementById('lotGrid');grid.innerHTML='';for(let i=0;i<60;i++){const s=document.createElement('div');s.className='space'+(i<Math.round(available/3883*60)?' open':'')+(i===11||i===37?' held':'');grid.appendChild(s)}}
-function setAvailability(){document.getElementById('available').textContent=available.toLocaleString();document.getElementById('statAvailable').textContent=available.toLocaleString();document.getElementById('mapCount').textContent=available+' open';let pct=available/3883*100;document.getElementById('progressBar').style.width=pct+'%';document.getElementById('percent').textContent=pct.toFixed(1)+'% of stated capacity';document.getElementById('lastUpdate').textContent=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});renderSpaces()}
-function simulateUpdate(){available=Math.max(0,Math.min(650,available+Math.floor(Math.random()*31)-15));setAvailability();toast('Demo availability refreshed. This is simulated—not live lot data.')}
-function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000)}
-function openNotify(){document.getElementById('notifyModal').classList.add('show')}
-function closeNotify(){document.getElementById('notifyModal').classList.remove('show')}
-function subscribeDemo(){const v=document.getElementById('emailInput').value;if(!v||!v.includes('@')){toast('Enter a valid email to try the demo flow.');return}closeNotify();document.getElementById('emailInput').value='';toast('Demo preference saved locally for this interaction. No email was sent.')}
-renderSpaces();
+const CAPACITY = 3892;
+const scenarios = {
+  low: {label:"Low-demand scenario", name:"Low demand", available:3200, condition:"Plenty of spaces", status:"Low demand", color:"green", explanation:"Low demand: most spaces are open. A student checking before leaving would see that parking is likely to be easier to find across the lot.", zones:["open","open","open","open","open","open","open","open","open"]},
+  moderate: {label:"Moderate-demand scenario", name:"Moderate demand", available:2200, condition:"Good availability", status:"Moderate demand", color:"green", explanation:"Moderate demand: many spaces remain available, although some sections are beginning to fill. Checking the section view could help students decide where to head first.", zones:["open","open","busy","open","busy","busy","busy","open","open"]},
+  high: {label:"High-demand scenario", name:"High demand", available:850, condition:"Busy · Plan extra time", status:"High demand", color:"amber", explanation:"High demand: many spaces are occupied, but some availability remains. Students may need extra time to find a space, especially near their preferred section.", zones:["busy","busy","busy","busy","busy","busy","busy","open","open"]},
+  full: {label:"Nearly-full scenario", name:"Nearly Full", available:120, condition:"Very limited availability", status:"Nearly full", color:"red", explanation:"Nearly full: very few spaces remain across the lot. Students should expect a difficult search and consider checking their permitted alternatives before driving in. This is a simulation, not a live warning.", zones:["full","full","full","busy","full","full","full","busy","busy"]}
+};
+const zoneNames=["A","B","C","D","E","F","G","J","M"];
+let currentScenario="high";
+function showPage(id){
+  document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));
+  document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+  document.getElementById("nav").classList.remove("open");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
+document.querySelectorAll(".scenario-btn").forEach(btn=>btn.addEventListener("click",()=>setScenario(btn.dataset.scenario)));
+function setScenario(key){
+  const s=scenarios[key]; if(!s)return; currentScenario=key;
+  document.querySelectorAll(".scenario-btn").forEach(btn=>{
+    const active=btn.dataset.scenario===key;
+    btn.classList.toggle("active",active); btn.setAttribute("aria-pressed",String(active));
+  });
+  document.getElementById("scenarioLabel").textContent=s.label;
+  document.getElementById("available").textContent=s.available.toLocaleString();
+  document.getElementById("mapCount").textContent=s.available.toLocaleString()+" open";
+  document.getElementById("condition").textContent=s.condition;
+  document.getElementById("mapStatus").textContent=s.status;
+  document.getElementById("mapStatus").className="status "+s.color;
+  document.getElementById("explanation").textContent=s.explanation;
+  const pct=s.available/CAPACITY*100;
+  document.getElementById("percent").textContent=pct.toFixed(1)+"% of capacity available";
+  document.getElementById("progressBar").style.width=pct+"%";
+  document.getElementById("availabilityProgress").setAttribute("aria-valuenow",pct.toFixed(1));
+  const bar=document.getElementById("progressBar");
+  bar.style.background=s.color==="red"?"var(--red)":s.color==="amber"?"var(--amber)":"var(--green)";
+  document.getElementById("available").style.color=s.color==="red"?"var(--red)":s.color==="amber"?"var(--amber)":"var(--green)";
+  document.querySelectorAll(".zone").forEach((zone,i)=>{
+    zone.classList.remove("open","busy","full","reduced");
+    zone.classList.add(s.zones[i]);
+  });
+}
+setScenario("high");
 </script>
 </body>
 </html>
