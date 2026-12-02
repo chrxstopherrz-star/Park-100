@@ -11,6 +11,63 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button{font:inherit;cursor:pointer}a{color:var(--maroon)}.shell{min-height:100vh}.topbar{min-height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,56px);position:sticky;top:0;z-index:20}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.06em;color:var(--maroon);white-space:nowrap}.brand-mark{width:38px;height:38px;border-radius:11px;background:var(--maroon);display:grid;place-items:center;color:white;font-size:21px}.brand small{display:block;font-size:9px;letter-spacing:.18em;color:#777;margin-top:2px}.nav{display:flex;gap:4px;flex-wrap:wrap}.nav button{border:0;background:transparent;color:#5d5d5d;padding:10px 12px;border-radius:9px;font-weight:700;font-size:12px}.nav button.active,.nav button:hover{background:#f4ebeb;color:var(--maroon)}.top-right{display:flex;align-items:center;gap:12px}.demo-pill{font-size:10px;font-weight:800;letter-spacing:.08em;color:#8b5e13;background:#fff5d9;border:1px solid #f0dfaa;padding:7px 10px;border-radius:30px;white-space:nowrap}.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 11px}.page{display:none;max-width:1240px;margin:auto;padding:34px clamp(18px,4vw,42px) 70px}.page.active{display:block}.eyebrow{font-size:11px;font-weight:900;letter-spacing:.16em;color:var(--maroon);text-transform:uppercase}.hero{background:linear-gradient(120deg,#430006,#6b1118 65%,#321014);border-radius:22px;padding:clamp(25px,5vw,48px);color:white;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"P100";position:absolute;right:-8px;bottom:-62px;font-size:clamp(130px,24vw,280px);font-weight:1000;letter-spacing:-.1em;color:rgba(255,255,255,.045);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:760px}.hero .eyebrow{color:#e5c66c}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.045em;margin:14px 0}.hero p{font-size:16px;line-height:1.65;color:#f0e6e6;max-width:680px;margin:0}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:10px;padding:12px 17px;font-weight:800;font-size:13px;transition:.18s}.btn-primary{background:var(--gold);color:#261c00}.btn-primary:hover{background:#e1bd4f;transform:translateY(-1px)}.btn-light{background:white;color:var(--maroon)}.btn-outline{background:white;border:1px solid var(--line);color:var(--ink)}.btn-dark{background:var(--maroon);color:white}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:32px 0 15px}.section-head h2{font-size:21px;margin:5px 0 0;letter-spacing:-.03em}.section-head p{margin:0;color:var(--muted);font-size:13px}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(3,1fr);margin-top:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 3px 12px rgba(0,0,0,.025)}.stat-label{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.08em;text-transform:uppercase}.stat-value{font-size:34px;font-weight:900;letter-spacing:-.05em;margin:8px 0 3px}.stat-note{font-size:11px;color:var(--muted);line-height:1.5}.green{color:var(--green)}.gold{color:var(--gold)}.dashboard-grid{grid-template-columns:1.25fr .9fr;margin-top:15px}.map-card{padding:20px}.map-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.map-head h3,.card h3{font-size:16px;margin:0}.map-head p,.card-sub{font-size:12px;color:var(--muted);margin:5px 0 0}.availability-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.availability-number{font-size:53px;font-weight:950;letter-spacing:-.06em;color:var(--green);line-height:1;margin:13px 0 6px}.progress{height:9px;background:#eee;border-radius:20px;overflow:hidden;margin:13px 0 7px}.progress span{display:block;height:100%;background:var(--green);border-radius:20px;transition:width .35s}.row-between{display:flex;align-items:center;justify-content:space-between;gap:10px}.tiny{font-size:11px;color:var(--muted);line-height:1.5}.status{display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:900;color:var(--green);letter-spacing:.06em;text-transform:uppercase}.status:before{content:"";width:7px;height:7px;background:currentColor;border-radius:50%}.status.amber{color:var(--amber)}.status.red{color:var(--red)}.scenario-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:15px}.scenario-btn{background:white;border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:left;color:var(--ink);transition:.18s}.scenario-btn strong{display:block;font-size:13px}.scenario-btn span{display:block;font-size:10px;color:var(--muted);margin-top:4px}.scenario-btn.active{border:2px solid var(--maroon);background:#fbf5f5;box-shadow:0 4px 14px rgba(80,0,0,.08)}.scenario-btn:focus-visible,.btn:focus-visible,.nav button:focus-visible{outline:3px solid #e0bd55;outline-offset:2px}.demo-explanation{border-left:4px solid var(--gold);background:#fffaf0;border-radius:0 10px 10px 0;padding:12px 14px;margin-top:13px;font-size:12px;line-height:1.6;color:#5c4a20}.visual-map{margin-top:17px;background:#eef1eb;border-radius:13px;min-height:330px;position:relative;overflow:hidden;padding:16px;border:1px solid #e1e6dc}.visual-map:before,.visual-map:after{content:"";position:absolute;background:#dce4d7;border-radius:40px;transform:rotate(-19deg)}.visual-map:before{width:120%;height:28px;top:48%;left:-8%}.visual-map:after{width:28px;height:140%;top:-20%;left:53%;transform:rotate(17deg)}.map-label{position:absolute;z-index:2;font-size:9px;color:#637060;font-weight:900;letter-spacing:.08em}.zone-grid{position:absolute;z-index:3;inset:16% 11% 15%;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:7px}.zone{border:1px solid #aab8a4;border-radius:9px;background:rgba(255,255,255,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;position:relative;min-width:0;text-align:center;transition:.25s}.zone b{font-size:13px;color:#354536}.zone small{font-size:8px;color:#667363}.zone .cam{font-size:12px;color:var(--maroon);font-weight:900}.zone.open{background:#d8f0e2;border-color:#4b9b70}.zone.busy{background:#f8e6c2;border-color:#c18b36}.zone.full{background:#f1d6d6;border-color:#b66a6a}.zone.reduced{opacity:.7}.zone.a{grid-column:2;grid-row:1}.zone.b{grid-column:1;grid-row:2}.zone.c{grid-column:2;grid-row:2}.zone.d{grid-column:1;grid-row:3}.zone.e{grid-column:2;grid-row:3}.zone.f{grid-column:3;grid-row:3}.zone.g{grid-column:3;grid-row:2}.zone.j{grid-column:4;grid-row:2}.zone.m{grid-column:4;grid-row:3}.arena{position:absolute;z-index:2;left:37%;top:28%;width:24%;height:22%;border:2px solid #9ca99a;background:#e4e9e0;border-radius:9px;display:grid;place-items:center;text-align:center;font-size:9px;font-weight:900;color:#556352;padding:4px}.map-legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}.legend{display:flex;align-items:center;gap:6px;font-size:10px;color:#626b60}.dot{width:9px;height:9px;border-radius:3px}.map-callout{position:absolute;z-index:5;right:14px;top:14px;background:#fff;border:1px solid var(--line);padding:8px 10px;border-radius:10px;box-shadow:var(--shadow);font-size:10px}.map-callout strong{display:block;font-size:16px;color:var(--green)}.side-stack{display:grid;gap:15px;align-content:start}.camera-list{display:grid;gap:9px;margin-top:13px}.camera-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11px}.camera-row span:last-child{font-weight:800;color:var(--maroon)}.notice{background:#fff9e9;border:1px solid #f0dfaa;color:#73540c;padding:13px 15px;border-radius:12px;font-size:12px;line-height:1.6;margin-top:15px}.feature-grid{grid-template-columns:repeat(3,1fr)}.feature-icon{width:38px;height:38px;border-radius:11px;background:#f5ebeb;color:var(--maroon);display:grid;place-items:center;font-size:18px;margin-bottom:13px}.feature h3{margin:0 0 7px}.feature p{font-size:12px;color:var(--muted);line-height:1.65;margin:0}.section-intro{max-width:800px;color:var(--muted);font-size:14px;line-height:1.7}.process-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:15px}.process-step{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}.process-step .num{width:29px;height:29px;border-radius:9px;background:#f5ebeb;color:var(--maroon);display:grid;place-items:center;font-weight:900;font-size:12px;margin-bottom:11px}.process-step h3{font-size:13px;margin:0 0 7px}.process-step p{font-size:11px;color:var(--muted);line-height:1.6;margin:0}.camera-plan{display:grid;grid-template-columns:1.1fr .9fr;gap:15px;margin-top:15px}.plan-map{background:#eef1eb;border:1px solid #e1e6dc;border-radius:14px;min-height:330px;position:relative;overflow:hidden;padding:20px}.plan-map svg{width:100%;height:100%;min-height:290px}.plan-list{display:grid;gap:8px}.plan-item{display:flex;gap:10px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:10px}.plan-item b{font-size:11px;color:var(--maroon);min-width:75px}.plan-item span{font-size:11px;color:#626b60;line-height:1.45}.two-col{grid-template-columns:1fr 1fr}.benefit-list{display:grid;gap:9px;margin-top:12px}.benefit{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.55;color:#535b63}.check{width:20px;height:20px;border-radius:6px;background:#e8f4ed;color:var(--green);display:grid;place-items:center;flex:0 0 auto;font-weight:900}.tag{display:inline-block;font-size:10px;font-weight:800;padding:5px 8px;border-radius:20px;background:#f5ebeb;color:var(--maroon)}.permit-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}.permit-box{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px}.permit-box h3{font-size:14px;margin:0 0 8px}.permit-box p{font-size:12px;color:#59616b;line-height:1.6;margin:0}.permit-box strong{color:var(--ink)}.investment-hero{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.investment-hero h2{font-size:28px;letter-spacing:-.04em;margin:8px 0}.price{font-size:42px;font-weight:950;color:var(--maroon);letter-spacing:-.06em}.price-label{font-size:11px;color:var(--muted)}.pitch-grid{grid-template-columns:repeat(3,1fr);margin-top:15px}.pitch-card p{font-size:12px;line-height:1.6;color:var(--muted)}.budget-row{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:center;margin:14px 0;font-size:12px}.budget-bar{height:8px;background:#eee;border-radius:10px;overflow:hidden}.budget-bar span{height:100%;display:block;background:var(--maroon)}.qa{border:1px solid var(--line);border-radius:12px;margin-top:9px;background:#fff;overflow:hidden}.qa summary{cursor:pointer;padding:15px 17px;font-weight:800;font-size:13px;list-style:none;display:flex;justify-content:space-between;gap:12px}.qa summary:after{content:"+";color:var(--maroon);font-size:18px}.qa[open] summary:after{content:"−"}.qa .answer{padding:0 17px 16px;font-size:12px;color:#59616b;line-height:1.7}.qa .answer strong{color:var(--ink)}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:15px}.step{border-top:3px solid var(--gold);background:white;border-radius:0 0 12px 12px;padding:15px}.step b{font-size:12px}.step p{font-size:11px;color:var(--muted);line-height:1.5}.code-card{background:#211719;color:#f4eaea;border-radius:13px;padding:17px;overflow:auto;font:11px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace}.code-card .goldtxt{color:#e5c66c}.footer{max-width:1240px;margin:0 auto;padding:0 30px 35px;color:#888;font-size:10px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.toast{position:fixed;bottom:20px;right:20px;background:#211719;color:white;padding:13px 17px;border-radius:10px;box-shadow:var(--shadow);font-size:12px;z-index:50;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.modal-backdrop{display:none;position:fixed;inset:0;background:rgba(15,10,10,.55);z-index:40;place-items:center;padding:20px}.modal-backdrop.show{display:grid}.modal{background:white;border-radius:18px;padding:25px;max-width:430px;width:100%;box-shadow:var(--shadow)}.modal h2{margin:0 0 7px;font-size:22px}.modal p{font-size:12px;line-height:1.6;color:var(--muted)}.modal input{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;margin:8px 0 14px}
 @media(max-width:900px){.nav{display:none;position:absolute;top:69px;left:0;right:0;background:#fff;padding:10px 18px 16px;border-bottom:1px solid var(--line);flex-direction:column}.nav.open{display:flex}.nav button{text-align:left}.menu-btn{display:block}.dashboard-grid,.camera-plan{grid-template-columns:1fr}.feature-grid,.pitch-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:repeat(3,1fr)}.investment-hero{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}}
 @media(max-width:600px){.page{padding-top:20px}.topbar{padding:0 15px}.demo-pill{display:none}.stats{grid-template-columns:1fr 1fr;gap:9px}.card{padding:15px}.stat-value{font-size:29px}.feature-grid,.pitch-grid,.permit-grid{grid-template-columns:1fr}.process-grid{grid-template-columns:1fr 1fr}.scenario-wrap{grid-template-columns:1fr 1fr}.visual-map{min-height:300px}.zone-grid{inset:19% 6% 17%;gap:4px}.zone small{font-size:7px}.zone b{font-size:11px}.arena{font-size:7px}.budget-row{grid-template-columns:1fr auto}.budget-row .budget-bar{grid-column:1/-1;grid-row:2}.section-head{align-items:start;flex-direction:column}.timeline{grid-template-columns:1fr 1fr}.price{font-size:36px}}
+
+.live-layout{display:grid;grid-template-columns:1.12fr .88fr;gap:16px;margin-top:16px}
+.live-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}
+.live-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.live-label{font-size:10px;font-weight:900;letter-spacing:.12em;color:var(--maroon);text-transform:uppercase}
+.live-state{display:inline-flex;align-items:center;gap:7px;border-radius:30px;padding:7px 10px;background:#fceeee;color:#8b2028;font-size:9px;font-weight:900;letter-spacing:.08em}
+.live-state i{width:7px;height:7px;border-radius:50%;background:#c8323e;box-shadow:0 0 0 4px #f7dddd}
+.ai-scene{height:285px;background:linear-gradient(180deg,#b8c4b8 0%,#87998a 37%,#45574a 38%,#29392f 100%);border-radius:12px;margin-top:13px;position:relative;overflow:hidden}
+.ai-scene:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 74px,rgba(255,255,255,.7) 75px 77px,transparent 78px 151px);opacity:.55;transform:perspective(280px) rotateX(10deg) scale(1.1)}
+.ai-scene:after{content:"";position:absolute;left:-5%;right:-5%;top:61%;height:3px;background:rgba(255,255,255,.65);transform:rotate(-3deg);box-shadow:0 46px 0 rgba(255,255,255,.25)}
+.ai-skyline{position:absolute;left:13px;top:12px;font-size:9px;font-weight:900;letter-spacing:.1em;color:#25372b;text-shadow:0 1px #fff}
+.ai-lot{position:absolute;inset:25% 8% 9%;display:grid;grid-template-columns:repeat(6,1fr);gap:7px;transform:perspective(320px) rotateX(12deg)}
+.ai-slot{position:relative;border-left:2px solid rgba(255,255,255,.75);border-right:2px solid rgba(255,255,255,.75)}
+.ai-car{position:absolute;left:12%;right:12%;top:var(--top,20%);height:32%;border-radius:7px;background:linear-gradient(90deg,#1b2930,#72848a 28%,#293c43 75%,#111c20);border:1px solid rgba(255,255,255,.35);box-shadow:0 4px 6px #17231c88}
+.ai-car:before{content:"";position:absolute;left:18%;right:18%;top:14%;height:28%;background:#a9babb;border-radius:4px}
+.ai-car.silver{background:linear-gradient(90deg,#606a6c,#d7d9d2,#6c7778)}
+.ai-car.red{background:linear-gradient(90deg,#59141b,#c45d60,#671d25)}
+.ai-car.white{background:linear-gradient(90deg,#87928c,#f4f1e8,#8d9991)}
+.ai-box{position:absolute;inset:var(--inset,12% 8% 9%);border:2px solid #65ef96;border-radius:6px;pointer-events:none}
+.ai-box em{position:absolute;top:-17px;left:-2px;background:#13783c;color:#fff;padding:3px 5px;border-radius:3px;font:800 8px ui-monospace,monospace;white-space:nowrap}
+.ai-slot.vacant .ai-box{border-color:#a8f3bd;background:#36b96920}
+.ai-slot.vacant .ai-box em{background:#16733d}
+.ai-slot.occupied .ai-box{border-color:#ffcf65}
+.ai-slot.occupied .ai-box em{background:#94600b}
+.ai-camera-hud{position:absolute;bottom:9px;left:11px;right:11px;display:flex;justify-content:space-between;gap:8px;color:white;font:9px ui-monospace,monospace;text-shadow:0 1px 3px #000}
+.ai-camera-hud b{color:#9df2b6}
+.live-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.live-controls button{border:1px solid var(--line);background:white;border-radius:9px;padding:9px 12px;font-size:11px;font-weight:800;color:#333}
+.live-controls button.primary{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.app-device{max-width:360px;margin:12px auto 0;border:7px solid #202020;border-radius:29px;background:#f7f7f7;overflow:hidden;box-shadow:0 10px 25px #00000018}
+.app-notch{height:17px;background:#202020;width:105px;margin:0 auto;border-radius:0 0 12px 12px}
+.app-screen{padding:14px 13px 17px}
+.app-brand{font-weight:950;color:var(--maroon);font-size:15px;letter-spacing:.03em}
+.app-location{font-size:9px;color:#777;margin-top:3px}
+.app-open{background:#fff;border:1px solid #e8e4e1;border-radius:13px;padding:13px;margin-top:12px}
+.app-open small{font-size:9px;color:#777;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.app-open strong{display:block;font-size:38px;letter-spacing:-.06em;color:#188552;line-height:1.1;margin-top:4px}
+.app-open span{font-size:10px;color:#666}
+.app-spots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.app-spot{border-radius:6px;text-align:center;padding:8px 2px;font-size:9px;font-weight:900;background:#d9f1e2;color:#146b3f;border:1px solid #b3ddc3}
+.app-spot.taken{background:#f5e4c6;color:#8b5b10;border-color:#e7d1a5}
+.app-spot.changed{outline:2px solid var(--maroon);outline-offset:1px;animation:spotflash 1.2s ease}
+@keyframes spotflash{50%{transform:scale(1.07);filter:brightness(1.08)}}
+.app-foot{display:flex;justify-content:space-between;margin-top:12px;font-size:9px;color:#777}
+.event-feed{display:grid;gap:8px;margin-top:12px;max-height:210px;overflow:auto}
+.event-item{display:flex;gap:9px;align-items:flex-start;padding:9px;background:#faf9f8;border:1px solid #eee9e5;border-radius:9px;font-size:10px;line-height:1.45}
+.event-icon{width:23px;height:23px;border-radius:7px;display:grid;place-items:center;background:#e1f2e7;color:#147345;font-weight:900;flex:none}
+.event-item b{display:block;color:#292929}
+.event-item small{color:#888;font-size:9px}
+.system-note{margin-top:14px;background:#fff8e8;border:1px solid #efdfb5;color:#705417;border-radius:12px;padding:12px 14px;font-size:11px;line-height:1.6}
+.live-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}
+.live-kpi{background:#faf9f8;border:1px solid #eee9e5;border-radius:10px;padding:11px}
+.live-kpi span{display:block;font-size:9px;color:#777;text-transform:uppercase;font-weight:900;letter-spacing:.06em}
+.live-kpi strong{display:block;font-size:21px;margin-top:4px}
+@media(max-width:850px){.live-layout{grid-template-columns:1fr}}
+@media(max-width:560px){.live-kpis{grid-template-columns:1fr 1fr}.ai-scene{height:230px}}
+
 </style>
 </head>
 <body>
@@ -19,6 +76,7 @@
   <div class="brand"><div class="brand-mark">P</div><div>PARK 100<small>LOT 100 PARKING INTELLIGENCE</small></div></div>
   <nav class="nav" id="nav" aria-label="Main navigation">
     <button class="active" data-page="dashboard">Overview & Demo</button>
+    <button data-page="live">AI Camera + App</button>
     <button data-page="how">How It Works</button>
     <button data-page="permits">Lot 100 Permits</button>
     <button data-page="investment">Investment</button>
@@ -39,7 +97,7 @@
   </div>
 
   <div class="grid stats">
-    <div class="card"><div class="stat-label">Official Lot 100 capacity</div><div class="stat-value">3,892</div><div class="stat-note">Total spaces shown on the Texas A&amp;M Lot 100 parking map.</div></div>
+    <div class="card"><div class="stat-label">Published Lot 100 inventory</div><div class="stat-value">3,892</div><div class="stat-note">Spaces listed on the official map dated Aug. 21, 2025; current usable inventory may differ.</div></div>
     <div class="card"><div class="stat-label">Proposed camera coverage</div><div class="stat-value">10</div><div class="stat-note">Conceptual camera plan across Lot 100 sections and access points.</div></div>
     <div class="card"><div class="stat-label">Prototype status</div><div class="stat-value" style="font-size:25px;color:var(--amber)">Simulation</div><div class="stat-note">No live camera feed or campus parking-system connection.</div></div>
   </div>
@@ -78,7 +136,7 @@
       <div class="availability-card" aria-live="polite">
         <div class="row-between"><div><div class="eyebrow" id="scenarioLabel">High-demand scenario</div><div class="availability-number" id="available">850</div><div class="tiny">simulated spaces available</div></div><div style="font-size:35px">🅿️</div></div>
         <div class="progress" role="progressbar" aria-label="Percentage of Lot 100 capacity available" aria-valuemin="0" aria-valuemax="100" aria-valuenow="21.8" id="availabilityProgress"><span id="progressBar" style="width:21.8%"></span></div>
-        <div class="row-between tiny"><span id="percent">21.8% of capacity available</span><span>3,892 total</span></div>
+        <div class="row-between tiny"><span id="percent">21.8% of published inventory available</span><span>3,892 listed</span></div>
         <div class="row-between" style="margin-top:15px"><span class="tiny">Parking condition</span><strong class="tiny" id="condition">Busy · Plan extra time</strong></div>
         <div class="demo-explanation" id="explanation">High demand: many spaces are occupied, but some availability remains. Students may need extra time to find a space, especially near their preferred section.</div>
       </div>
@@ -103,17 +161,93 @@
   </div>
 </section>
 
+
+<section class="page" id="live">
+  <div class="eyebrow">Park 100 · Proposed intelligent parking network</div>
+  <h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">AI cameras that update the student app.</h1>
+  <p class="section-intro">This is the core Park 100 concept: AI-enabled cameras monitor mapped parking spaces, detect likely vehicle arrivals and departures, and send confirmed occupancy changes to a student app or website. The goal is automatic, near-real-time, space-by-space information—not just a lot-wide estimate.</p>
+  <div class="live-topline" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0">
+    <span class="live-state"><i></i> PROPOSED SYSTEM · SIMULATED PREVIEW</span>
+    <span class="tiny">Illustrative camera view · simulated AI events · proposed app interface</span>
+  </div>
+  <div class="live-kpis">
+    <div class="live-kpi"><span>Published inventory*</span><strong>3,892</strong></div>
+    <div class="live-kpi"><span>Sample open spaces</span><strong id="liveOpenCount">846</strong></div>
+    <div class="live-kpi"><span>Latest demo update</span><strong id="liveUpdateTime" style="font-size:16px">Just now</strong></div>
+  </div>
+  <p class="tiny" style="margin-top:7px">*Published inventory from the Texas A&amp;M Lot 100 map dated August 21, 2025; it is a reference figure, not a verified current count of usable spaces. The open-space figures shown here are simulated.</p>
+  <div class="live-layout">
+    <div class="live-panel">
+      <div class="live-head"><div><div class="live-label">01 · AI camera detection</div><h2 style="font-size:19px;margin:5px 0">Camera 03 · Central parking rows</h2><div class="tiny">The AI identifies individual spaces and tracks occupancy changes.</div></div><span class="status">System preview active</span></div>
+      <div class="ai-scene">
+        <div class="ai-skyline">PARK 100 / CAMERA 03 / ZONE F-G</div>
+        <div class="ai-lot" id="aiLot">
+          <div class="ai-slot occupied"><div class="ai-car"></div><div class="ai-box"><em>F-021 · OCCUPIED</em></div></div>
+          <div class="ai-slot vacant"><div class="ai-box"><em>F-022 · AVAILABLE</em></div></div>
+          <div class="ai-slot occupied"><div class="ai-car silver"></div><div class="ai-box"><em>F-023 · OCCUPIED</em></div></div>
+          <div class="ai-slot vacant"><div class="ai-box"><em>F-024 · AVAILABLE</em></div></div>
+          <div class="ai-slot occupied"><div class="ai-car red"></div><div class="ai-box"><em>F-025 · OCCUPIED</em></div></div>
+          <div class="ai-slot vacant"><div class="ai-box"><em>F-026 · AVAILABLE</em></div></div>
+        </div>
+        <div class="ai-camera-hud"><span>CAM-03 · SIMULATED AI CLASSIFICATION <b>DEMO</b></span><span id="cameraTimestamp">--:--:--</span></div>
+      </div>
+      <div class="live-controls">
+        <button class="primary" id="simulateLeave">↗ Simulate vehicle leaving</button>
+        <button id="simulateArrive">↘ Simulate vehicle arriving</button>
+        <button id="simulateAuto">▶ Auto-demo: off</button>
+      </div>
+      <div class="tiny" style="margin-top:9px">Use the controls to demonstrate how one vehicle movement changes a specific space and automatically updates the simulated app preview.</div>
+      <div class="system-note"><strong>What the proposed AI does:</strong> It analyzes camera video, matches detected vehicles to mapped parking-space boundaries, and publishes an event such as “F-022 changed from occupied to available.” Low-confidence or obstructed views should be marked unknown for verification rather than reported as open.</div>
+    </div>
+    <div class="live-panel">
+      <div class="live-head"><div><div class="live-label">02 · Student app experience</div><h2 style="font-size:19px;margin:5px 0">Park 100 mobile app</h2><div class="tiny">The student app is designed to receive the confirmed space-status change automatically, near real time.</div></div><span class="status">Demo connection · simulated</span></div>
+      <div class="app-device">
+        <div class="app-notch"></div>
+        <div class="app-screen">
+          <div class="app-brand">PARK 100</div><div class="app-location">TEXAS A&amp;M UNIVERSITY · LOT 100</div>
+          <div class="app-open"><small>Estimated spaces available</small><strong id="appOpenCount">846</strong><span>Lot-wide estimate · sample data</span></div>
+          <div class="row-between" style="margin-top:13px"><strong style="font-size:11px">Section F · Individual spaces</strong><span class="tiny">Tap-free automatic update</span></div>
+          <div class="app-spots" id="appSpots">
+            <div class="app-spot taken" data-space="F-021">F-021<br>TAKEN</div>
+            <div class="app-spot" data-space="F-022">F-022<br>OPEN</div>
+            <div class="app-spot taken" data-space="F-023">F-023<br>TAKEN</div>
+            <div class="app-spot" data-space="F-024">F-024<br>OPEN</div>
+            <div class="app-spot taken" data-space="F-025">F-025<br>TAKEN</div>
+            <div class="app-spot" data-space="F-026">F-026<br>OPEN</div>
+            <div class="app-spot" data-space="F-027">F-027<br>OPEN</div>
+            <div class="app-spot taken" data-space="F-028">F-028<br>TAKEN</div>
+          </div>
+          <div class="app-foot"><span id="appFreshness">Demo updated just now</span><span>● Simulated</span></div>
+        </div>
+      </div>
+      <div class="live-label" style="margin-top:15px">03 · Automatic activity updates</div>
+      <div class="event-feed" id="eventFeed" aria-live="polite">
+        <div class="event-item"><div class="event-icon">✓</div><div><b>Demo system · Camera 03</b><small>Simulating mapped spaces in Section F</small></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="section-head"><div><div class="eyebrow">The complete connection</div><h2>One event travels from the parking space to the student's phone.</h2></div></div>
+  <div class="process-grid">
+    <div class="process-step"><div class="num">01</div><h3>Camera sees movement</h3><p>An AI-enabled camera would monitor its assigned rows and mapped parking-space boundaries, subject to the final camera design and operating settings.</p></div>
+    <div class="process-step"><div class="num">02</div><h3>AI confirms a change</h3><p>Computer vision detects a vehicle entering or leaving a specific mapped space and checks confidence.</p></div>
+    <div class="process-step"><div class="num">03</div><h3>Event is published</h3><p>A time-stamped occupancy event is sent securely to the Park 100 backend through the network.</p></div>
+    <div class="process-step"><div class="num">04</div><h3>App updates automatically</h3><p>The affected space, section total, and lot-wide estimate would update automatically without a student manually refreshing; actual update speed would depend on detection and network performance.</p></div>
+    <div class="process-step"><div class="num">05</div><h3>Student makes a choice</h3><p>The student checks the app before arriving and sees which areas have available spaces.</p></div>
+  </div>
+  <div class="notice"><strong>Important for the project presentation:</strong> This page demonstrates the proposed experience with simulated events. The proposed system is intended to update the student app automatically in near real time, but this prototype is not connected to installed cameras, a live AI detection model, or a Texas A&amp;M parking database. A live deployment would require approved camera hardware, camera-to-space mapping, an edge-AI or server detection service, reliable network connectivity, a backend/API, and a deployed mobile app or responsive website. Actual update speed and detection accuracy would need to be tested in Lot 100.</div>
+</section>
+
 <section class="page" id="how">
   <div class="eyebrow">The product</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">A simple experience, powered by a coordinated system.</h1>
-  <p class="section-intro">Park 100 is an information layer. It would not sell permits, change permit permissions, reserve spaces, or replace Transportation Services. Its purpose is to estimate availability and make that information easier for students to understand before they arrive.</p>
+  <p class="section-intro">Park 100 is an information layer. It would not sell permits, change permit permissions, reserve spaces, or replace Transportation Services. Its purpose is to detect the occupancy of individual monitored spaces and make those updates available to students before they arrive.</p>
 
   <div class="section-head"><div><div class="eyebrow">The process, step by step</div><h2>From an empty parking space to a student's screen</h2></div></div>
   <div class="process-grid">
-    <div class="process-step"><div class="num">01</div><h3>Camera observes</h3><p>Proposed cameras are positioned to view agreed-upon parking rows and entry/exit areas. They observe parking-space activity, not driver identity.</p></div>
-    <div class="process-step"><div class="num">02</div><h3>Computer vision classifies</h3><p>Software analyzes the image and estimates whether each monitored space is occupied, available, or uncertain. Unclear detections can be flagged instead of guessed.</p></div>
-    <div class="process-step"><div class="num">03</div><h3>Central system checks</h3><p>Zone results are time-stamped, checked for duplicate counts and stale camera feeds, and combined into a Lot 100 estimate. The system can show a confidence or last-updated indicator.</p></div>
-    <div class="process-step"><div class="num">04</div><h3>Website displays</h3><p>The student-facing website receives the approved availability estimate and presents a simple count, percentage, demand status, and section-level visual.</p></div>
-    <div class="process-step"><div class="num">05</div><h3>People make a decision</h3><p>Students use the information to plan when to leave and where to look. Transportation Services can review aggregated trends to inform operations.</p></div>
+    <div class="process-step"><div class="num">01</div><h3>Camera observes</h3><p>Proposed cameras are positioned to view agreed-upon parking rows and entry/exit areas. The intended function is to classify parking-space occupancy, not identify drivers. Camera angles and image handling would need privacy and security review.</p></div>
+    <div class="process-step"><div class="num">02</div><h3>Computer vision classifies</h3><p>AI analyzes the video and classifies each mapped space as occupied, available, or uncertain, updating its status when a vehicle arrives or leaves. Unclear detections can be flagged instead of guessed.</p></div>
+    <div class="process-step"><div class="num">03</div><h3>Central system checks</h3><p>Space-level events are time-stamped, checked for confidence and stale camera feeds, and used to update the individual space, section totals, and lot-wide availability.</p></div>
+    <div class="process-step"><div class="num">04</div><h3>Website displays</h3><p>The student-facing app or website receives occupancy events and automatically updates the affected space, section availability, and lot-wide count without requiring a manual refresh.</p></div>
+    <div class="process-step"><div class="num">05</div><h3>People make a decision</h3><p>Students use the updated map to identify available spaces before arriving. Transportation Services can review aggregated trends to inform operations.</p></div>
   </div>
   <div class="notice"><strong>Important technical boundary:</strong> Computer vision would estimate space occupancy; it would not automatically know whether a vehicle has the correct permit. Permit enforcement remains a separate Transportation Services function. A real system would need validation, privacy review, cybersecurity review, maintenance, and human oversight.</div>
 
@@ -161,7 +295,7 @@
 
   <div class="section-head"><div><div class="eyebrow">Diffusion of innovation</div><h2>Why students and the university could adopt it</h2></div></div>
   <div class="grid feature-grid">
-    <div class="card"><h3>Relative advantage</h3><p class="feature p">Students could spend less time circling, reduce unnecessary fuel use, and make more informed decisions about when to leave. More predictable parking may help students arrive to class on time and support attendance. These are expected benefits to measure, not guaranteed outcomes.</p></div>
+    <div class="card"><h3>Relative advantage</h3><p class="feature p">Students could spend less time circling, reduce unnecessary fuel use, and make more informed decisions about when to leave. More predictable parking may help students plan their trips and reduce parking-related delays. These are expected benefits to measure, not guaranteed outcomes.</p></div>
     <div class="card"><h3>Compatibility</h3><p class="feature p">The tool adds information to existing parking routines. It does not replace permits or change where a person is authorized to park.</p></div>
     <div class="card"><h3>Low user complexity</h3><p class="feature p">The technology is behind the scenes. The student experience is simple: open the website, check the demand level, and plan accordingly.</p></div>
     <div class="card"><h3>Trialability</h3><p class="feature p">A limited pilot can test one defined area before any wider rollout. Feedback can guide improvements.</p></div>
@@ -195,7 +329,7 @@
 
 <section class="page" id="permits">
   <div class="eyebrow">Current parking context</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">Understanding Lot 100 permits.</h1>
-  <p class="section-intro">Park 100 is an information concept, not a permit system. Students must always follow their assigned permit, posted signs, and Transportation Services guidance. The following summary reflects the 2026–27 Lot 100 changes announced by Texas A&amp;M.</p>
+  <p class="section-intro">Park 100 is a proposed information service, not a permit system. The current website is a simulated prototype; a future deployment would provide estimated space availability. Students must always follow their assigned permit, posted signs, and Transportation Services guidance. The following summary reflects the 2026–27 Lot 100 changes announced by Texas A&amp;M.</p>
   <div class="notice"><strong>Effective August 24, 2026:</strong> Several sections surrounding Reed Arena changed from Any Valid Permit (AVP) access to Lot 100 permit-only during weekday daytime hours.</div>
   <div class="permit-grid">
     <div class="permit-box"><h3>Lot 100 permit required</h3><p><strong>Sections 100A–C and 100E–G</strong> require a Lot 100 permit Monday through Friday, 6:00 a.m. to 5:00 p.m.</p></div>
@@ -215,8 +349,8 @@
   <div class="section-head"><div><div class="eyebrow">Official information</div><h2>Check the latest rules before parking.</h2></div></div>
   <div class="card">
     <p class="tiny">Texas A&amp;M Transportation Services links:</p>
-    <p><a href="https://parking.tamu.edu/Parking/faqpermit/change.aspx" target="_blank" rel="noopener">Parking Changes This Permit Year — official permit rules</a></p>
-    <p><a href="https://transit.tamu.edu/About/campusprojects/2026-lot100.aspx" target="_blank" rel="noopener">Lot 100 Updates — official project information</a></p>
+    <p><a href="https://transport.tamu.edu/Parking/faqpermit/change.aspx" target="_blank" rel="noopener">Parking Changes This Permit Year — official permit rules</a></p>
+    <p><a href="https://transport.tamu.edu/About/campusprojects/2026-lot100.aspx" target="_blank" rel="noopener">Lot 100 Updates — official project information</a></p>
     <p><a href="https://transport.tamu.edu/WebFS/Transport/Maps/lots/100all.pdf" target="_blank" rel="noopener">Official Lot 100 parking map (PDF)</a></p>
   </div>
 </section>
@@ -229,7 +363,7 @@
   </div>
   <div class="grid pitch-grid">
     <div class="card pitch-card"><div class="eyebrow">The problem</div><h3>Students cannot plan around what they cannot see.</h3><p>People may arrive early, circle the lot, spend time and fuel searching, or risk being late to class.</p></div>
-    <div class="card pitch-card"><div class="eyebrow">The solution</div><h3>Give users a clearer picture before they park.</h3><p>Proposed camera zones and computer vision would estimate space availability and send aggregated information to a simple website.</p></div>
+    <div class="card pitch-card"><div class="eyebrow">The solution</div><h3>Give users a clearer picture before they park.</h3><p>Proposed camera zones and computer vision would estimate occupancy for individual mapped spaces, then make those space-level statuses and section/lot-wide estimates available through a student app or website.</p></div>
     <div class="card pitch-card"><div class="eyebrow">The opportunity</div><h3>Start with one high-need location.</h3><p>Lot 100 provides a defined pilot environment. If the system proves accurate, useful, and feasible, the university could evaluate future applications.</p></div>
   </div>
   <div class="section-head"><div><div class="eyebrow">Investment planning</div><h2>How the $350,000 could be evaluated</h2></div><p>Illustrative planning categories — not a final budget</p></div>
@@ -266,17 +400,18 @@
 <section class="page" id="questions">
   <div class="eyebrow">Prepare for questions</div><h1 style="font-size:38px;letter-spacing:-.05em;margin:8px 0">Questions worth being ready for.</h1>
   <p class="section-intro">The strongest answers are straightforward: explain who needs the system, what it actually does, what is still a proposal, and how the team would prove that it works.</p>
-  <details class="qa" open><summary>Who would use Park 100 first, by name?</summary><div class="answer"><strong>The first organizational user should be Texas A&amp;M Transportation Services</strong>, especially the staff responsible for parking operations, Lot 100, and parking technology. The first end users would be students and employees who regularly park in Lot 100, particularly Lot 100 permit holders. A small group of frequent users could participate in an initial pilot.</div></details>
+  <details class="qa" open><summary>Who would use Park 100 first?</summary><div class="answer"><strong>A potential institutional partner would be Texas A&amp;M Transportation Services</strong>, especially staff responsible for parking operations, Lot 100, and parking technology. This is a proposed partnership, not an existing university commitment. The first end users would be students and employees who regularly park in Lot 100, particularly Lot 100 permit holders. A small group of frequent users could participate in an initial pilot.</div></details>
   <details class="qa"><summary>Why would Transportation Services switch or adopt it?</summary><div class="answer">Park 100 would not ask Transportation Services to replace its current permit or enforcement systems. It offers a possible additional source of occupancy information for a surface lot. The reason to adopt it would be evidence that the information is accurate, useful to drivers, operationally manageable, and worth its full lifecycle cost.</div></details>
   <details class="qa"><summary>What is the hardest part?</summary><div class="answer">The hardest part is not building the website. It is reliably detecting open spaces across a large outdoor lot under changing lighting, weather, vehicle sizes, and camera angles. The team would also need university approval, reliable power and network access, privacy and cybersecurity review, maintenance planning, and a way to verify accuracy.</div></details>
   <details class="qa"><summary>How will you know it works?</summary><div class="answer">Run a controlled pilot and compare the system's availability estimates with manual ground-truth counts at scheduled times. Measure detection accuracy, stale or missing camera data, average time spent searching, user adoption, student feedback, and parking-related arrival delays. Set success thresholds with Transportation Services before the pilot begins.</div></details>
   <details class="qa"><summary>How did you make the website?</summary><div class="answer">The prototype was built with <strong>HTML, CSS, and JavaScript</strong>. HTML creates the page sections and buttons, CSS controls the Texas A&amp;M-inspired design and responsive layout, and JavaScript makes the demo interactive. When a user selects Low, Moderate, High, or Nearly Full, JavaScript updates the sample space count, percentage, progress bar, status, explanation, and section visualization. The current website uses simulated data; it is not connected to cameras or a live parking database.</div></details>
-  <details class="qa"><summary>Does Park 100 show live parking data?</summary><div class="answer"><strong>No.</strong> The website is a working demonstration of how a future system could look. All four parking scenarios use simulated values. No proposed cameras are installed or connected, and the site does not receive data from Texas A&amp;M Transportation Services.</div></details>
-  <details class="qa"><summary>Does this innovation already exist?</summary><div class="answer">Texas A&amp;M provides parking information and live availability for some facilities, including garages. Park 100's proposed focus is estimating availability in a surface lot such as Lot 100. The team should describe this as a proposed extension of parking information rather than claiming that no parking availability tools exist.</div></details>
-  <details class="qa"><summary>Why start with Lot 100?</summary><div class="answer">Lot 100 is a large, recognizable parking area with a stated capacity of 3,892 spaces and multiple sections around Reed Arena and nearby athletic facilities. It provides a defined setting to test whether section-level availability information would be useful. Transportation Services would still need to confirm the best pilot boundaries.</div></details>
+  <details class="qa"><summary>Does this current website prototype show live parking data?</summary><div class="answer"><strong>No—not yet.</strong> This website is a working demonstration, but its parking scenarios and camera events use simulated values. No Park 100 cameras or AI detection service are installed or connected, and the site does not receive live data from Texas A&amp;M Transportation Services. This limitation applies to the current prototype, not to the intended system.</div></details><details class="qa"><summary>Would the proposed Park 100 system update the app automatically in near real time?</summary><div class="answer"><strong>Yes. That is the central idea.</strong> In a real deployment, AI-enabled cameras would analyze mapped parking spaces and identify likely arrivals or departures. Once a change is confirmed, the system would send a time-stamped event to a backend, which would automatically update the affected space and the section/lot-wide estimates in the student app or website—without a manual refresh. The intended experience is near-real-time updating, not a guarantee of zero delay. Detection processing, network conditions, obstructions, and low-confidence images can affect timing, so the system should show when information is uncertain or out of date.</div></details>
+  <details class="qa"><summary>Is the camera-and-app approach technically realistic?</summary><div class="answer">Yes, the underlying approach has been demonstrated in published research: cameras can be mapped to individual parking-space regions, computer vision can classify occupancy, and a backend can publish updates to a dashboard. That supports the technical plausibility of Park 100, but it does not prove that this proposed camera layout, budget, detection accuracy, or update speed will work at Lot 100. Those details would need a site assessment and pilot testing. <a href="https://www.mdpi.com/1424-8220/25/22/7009" target="_blank" rel="noopener">Read a 2025 outdoor parking-space detection study</a>.</div></details>
+  <details class="qa"><summary>Does this innovation already exist?</summary><div class="answer">Texas A&amp;M already publishes real-time availability counts for several parking garages on its Visitor Parking page. Park 100's proposed distinction is applying camera-based, individual-space occupancy estimates to a surface lot such as Lot 100. Parking availability information itself is not new; the proposed surface-lot, space-by-space approach is the innovation being explored. <a href="https://transport.tamu.edu/Parking/visitor.aspx" target="_blank" rel="noopener">View Texas A&amp;M's live garage counts</a>.</div></details>
+  <details class="qa"><summary>Why start with Lot 100?</summary><div class="answer">Lot 100 is a recognizable parking area with 3,892 spaces shown on the Texas A&amp;M Lot 100 map dated August 21, 2025. Treat that figure as the map's published inventory—not a verified current count of usable spaces. Construction and operational changes may affect the current inventory, so Transportation Services would need to confirm the present count and the best pilot boundaries. Lot 100 offers a defined setting to test whether space-level availability information would be useful.</div></details>
   <details class="qa"><summary>How does computer vision know whether a space is open?</summary><div class="answer">A camera captures an image of a designated parking area. Computer-vision software analyzes the image and classifies each monitored space as likely occupied, likely available, or uncertain. The system time-stamps the result and combines it with other camera zones. It should flag low-confidence detections and avoid presenting uncertain information as fact.</div></details>
-  <details class="qa"><summary>Will the cameras identify drivers or read license plates?</summary><div class="answer">That is not part of the proposed Park 100 concept. The intended purpose is to estimate whether spaces are occupied, not identify people or enforce permits. Any camera deployment would require university privacy, legal, security, and operational review, including decisions about what imagery is processed, retained, or discarded.</div></details>
-  <details class="qa"><summary>What is the relative advantage?</summary><div class="answer">Students could reduce unnecessary circling, save time and potentially fuel, and make a more informed decision about when to leave. Better arrival planning may help students get to class on time and support attendance. Transportation Services could gain aggregated demand information to guide operations. These outcomes must be measured during a pilot rather than promised in advance.</div></details>
+  <details class="qa"><summary>Will the cameras identify drivers or read license plates?</summary><div class="answer">That is not part of the proposed Park 100 function. The system needs to determine whether a mapped space is occupied; it does not need to identify drivers or read license plates. The design should minimize collection of identifying information, but cameras may incidentally capture vehicles or people. Camera angles, image processing, masking, retention, and access controls would need university privacy, legal, security, and operational review before deployment.</div></details>
+  <details class="qa"><summary>What is the relative advantage?</summary><div class="answer">Students could reduce unnecessary circling, save time and potentially fuel, and make a more informed decision about when to leave. Better arrival information may help students plan their trips and reduce parking-related delays. Transportation Services could gain aggregated demand information to guide operations. These outcomes must be measured during a pilot rather than promised in advance.</div></details>
   <details class="qa"><summary>How could the university save money in the future?</summary><div class="answer">The system could help the university understand when and where parking demand is highest, potentially supporting better decisions about staffing, communication, and future capacity planning. A pilot may also prevent premature expansion by showing whether the system delivers enough value to justify its operating costs. Any savings would need to be calculated from actual data and lifecycle expenses.</div></details>
   <details class="qa"><summary>What is the compatibility?</summary><div class="answer">Park 100 is designed to complement the existing parking system. It would not change a student's permit, assigned parking location, or parking rules. The website would show estimated physical availability, while users would remain responsible for checking whether their permit is valid in that section.</div></details>
   <details class="qa"><summary>What is the biggest obstacle to adoption?</summary><div class="answer">Transportation Services would need confidence that the system is accurate, secure, privacy-conscious, reliable in outdoor conditions, and affordable to maintain. A small pilot with clear performance measures is a more realistic first step than proposing an immediate campus-wide installation.</div></details>
@@ -325,7 +460,7 @@ function setScenario(key){
   document.getElementById("mapStatus").className="status "+s.color;
   document.getElementById("explanation").textContent=s.explanation;
   const pct=s.available/CAPACITY*100;
-  document.getElementById("percent").textContent=pct.toFixed(1)+"% of capacity available";
+  document.getElementById("percent").textContent=pct.toFixed(1)+"% of published inventory available";
   document.getElementById("progressBar").style.width=pct+"%";
   document.getElementById("availabilityProgress").setAttribute("aria-valuenow",pct.toFixed(1));
   const bar=document.getElementById("progressBar");
@@ -337,6 +472,69 @@ function setScenario(key){
   });
 }
 setScenario("high");
+
+// Park 100 AI-camera / app experience: simulated events for the prototype only.
+(function(){
+  const lot=document.getElementById('aiLot');
+  if(!lot) return;
+  const openEl=document.getElementById('liveOpenCount');
+  const appOpen=document.getElementById('appOpenCount');
+  const updateTime=document.getElementById('liveUpdateTime');
+  const cameraTime=document.getElementById('cameraTimestamp');
+  const feed=document.getElementById('eventFeed');
+  const spots=[...lot.querySelectorAll('.ai-slot')];
+  let openCount=846, autoTimer=null, sequence=0;
+  const initial=[true,false,true,false,true,false];
+  const occupied=initial.slice();
+  function now(){return new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',second:'2-digit'});}
+  function paint(index, isOccupied){
+    const slot=spots[index], id='F-'+String(21+index).padStart(3,'0');
+    slot.classList.toggle('occupied',isOccupied); slot.classList.toggle('vacant',!isOccupied);
+    let car=slot.querySelector('.ai-car');
+    if(isOccupied && !car){car=document.createElement('div');car.className='ai-car '+(['','silver','red','white'][index%4]);slot.prepend(car);}
+    if(!isOccupied && car) car.remove();
+    const label=slot.querySelector('.ai-box em');
+    label.textContent=id+' · '+(isOccupied?'OCCUPIED':'AVAILABLE');
+    const appSpot=document.querySelector('.app-spot[data-space="'+id+'"]');
+    if(appSpot){
+      appSpot.classList.toggle('taken',isOccupied);
+      appSpot.innerHTML=id+'<br>'+(isOccupied?'TAKEN':'OPEN');
+      appSpot.classList.remove('changed'); void appSpot.offsetWidth; appSpot.classList.add('changed');
+    }
+  }
+  function logEvent(index, isOccupied){
+    const id='F-'+String(21+index).padStart(3,'0');
+    const verb=isOccupied?'Demo: vehicle detected · space occupied':'Demo: vehicle departed · space available';
+    const item=document.createElement('div'); item.className='event-item';
+    item.innerHTML='<div class="event-icon">'+(isOccupied?'↘':'✓')+'</div><div><b>'+verb+'</b><small>'+id+' · Camera 03 · '+now()+' · Demo app status synchronized</small></div>';
+    feed.prepend(item); while(feed.children.length>5) feed.lastElementChild.remove();
+  }
+  function refresh(index, isOccupied){
+    if(occupied[index]===isOccupied) return;
+    occupied[index]=isOccupied; openCount += isOccupied ? -1 : 1;
+    paint(index,isOccupied); openEl.textContent=openCount.toLocaleString(); appOpen.textContent=openCount.toLocaleString();
+    const t=now(); updateTime.textContent=t; cameraTime.textContent=t;
+    document.getElementById('appFreshness').textContent='Demo updated '+t;
+    logEvent(index,isOccupied);
+  }
+  document.getElementById('simulateLeave').addEventListener('click',()=>{
+    let i=occupied.findIndex(v=>v); if(i<0)i=0; refresh(i,false);
+  });
+  document.getElementById('simulateArrive').addEventListener('click',()=>{
+    let i=occupied.findIndex(v=>!v); if(i<0)i=0; refresh(i,true);
+  });
+  document.getElementById('simulateAuto').addEventListener('click',function(){
+    if(autoTimer){clearInterval(autoTimer);autoTimer=null;this.textContent='▶ Auto-demo: off';}
+    else{
+      this.textContent='Ⅱ Auto-demo: on';
+      autoTimer=setInterval(()=>{sequence++;const i=sequence%spots.length;refresh(i,!occupied[i]);},3200);
+    }
+  });
+  document.getElementById('liveUpdateTime').textContent=now();
+  document.getElementById('cameraTimestamp').textContent=now();
+  spots.forEach((s,i)=>paint(i,occupied[i]));
+})();
+
 </script>
 </body>
 </html>
